@@ -119,16 +119,16 @@ a.card:hover .go{color:var(--orange)}
 .ci{margin:30px 0 26px;padding:26px 0 8px;border-top:1.5px dashed var(--line);border-bottom:1.5px dashed var(--line)}
 .ci-kicker{font-family:var(--hand);font-size:21px;color:var(--orange)}
 .ci h3{font-size:clamp(22px,2.4vw,28px);margin:2px 0 14px}
-.ci-chart{margin:0 0 18px}
+.ci-chart{margin:6px 0 18px;max-width:480px}
 .ci-chart svg{width:100%;height:auto;display:block;overflow:visible}
 .ci-big{font-family:var(--display);font-weight:600;font-size:26px;fill:var(--ink)}
 .ci-name{font-family:var(--display);font-weight:600;font-size:22px;fill:var(--orange)}
-.ci-hand{font-family:var(--hand);font-size:18px;fill:var(--ink-soft)}
+.ci-hand{font-family:var(--hand);font-size:21px;fill:var(--ink-soft)}
 .ci-key{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:10px 0 0;font-family:var(--hand);font-size:20px;color:var(--forest)}
 .ci-key .ci-eq{font-family:var(--display);font-weight:600;font-size:17px;color:var(--orange)}
 .ci-key i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}
 .ci-chart figcaption{margin-top:10px;font-size:13.5px;line-height:1.5;color:var(--ink-soft)}
-.ci > p{margin:0 0 14px}
+.ci > p{margin:0 0 18px}
 @media (max-width:620px){.ci-big{font-size:34px}.ci-name{display:none}.ci-hand{font-size:24px}.ci-key .ci-eq{flex-basis:100%}}
 
 /* sign up */
