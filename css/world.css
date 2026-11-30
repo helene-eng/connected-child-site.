@@ -30,6 +30,18 @@
 .research .k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--w);filter:brightness(.8);margin-bottom:6px}
 .research p{margin:0 0 10px}
 .research p:last-of-type{margin-bottom:0}
+/* research boxes start collapsed: the finding's header carries the takeaway */
+details.research{padding:0}
+details.research > summary.k{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;padding:14px 22px}
+details.research > summary.k::-webkit-details-marker{display:none}
+details.research .rs-more::after{content:"Read the research +";font-family:var(--hand);font-size:18px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink);filter:none;white-space:nowrap}
+details.research[open] .rs-more::after{content:"Close −"}
+details.research > summary.k:hover .rs-more::after{color:var(--orange)}
+details.research[open] > summary.k{padding-bottom:6px}
+details.research > :not(summary){margin-left:22px;margin-right:22px}
+details.research[open]{padding-bottom:20px}
+details.research > summary.k{filter:none}
+details.research .rs-label{color:var(--w);filter:brightness(.8)}
 details.src{margin-top:12px;font-size:14px;color:var(--ink-soft)}
 details.src summary{cursor:pointer;font-weight:600;color:var(--ink)}
 details.src ul{margin:8px 0 0;padding-left:18px;display:grid;gap:4px}
@@ -240,3 +252,4 @@ a.link:hover{border-color:var(--c);transform:translateY(-2px)}
 .wide-art img{width:100%}
 .links .link{grid-template-columns:1fr;gap:8px;align-content:start}
 .links .link img{width:56px;height:56px;object-fit:contain}
+.rs-lead{margin:0 0 4px;max-width:62ch;color:var(--ink)}
