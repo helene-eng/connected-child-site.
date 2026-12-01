@@ -25,8 +25,8 @@
 <header class="wrap top">
   <a class="mark" href="#">The Connected Child <span>Field Notes</span></a>
   <nav aria-label="Main">
-    <a href="#worlds">The six worlds</a>
     <a href="moments.html">Start with your moment</a>
+    <a href="#worlds">The six worlds</a>
     <a href="#why">Why we made this</a>
     <a href="sources.html">Sources</a>
     <a href="https://www.instagram.com/connectedchildfieldnotes/" target="_blank" rel="noopener">Instagram</a>
@@ -35,15 +35,27 @@
 </header>
 
 <main>
-  <section class="wrap hero">
+  <section class="wrap hero hero-pick">
     <div class="eyebrow">A field journal about science, wonder, and everyday adventures that shape childhood</div>
     <h1>Children grow through what they connect with.</h1>
-    <p>The more I read about <strong>what helps children thrive</strong>, the more I realized how much their early environment matters. These first years are a remarkable time of growth, when everyday experiences help shape their developing brains, bodies, and well-being.</p>
-    <p>Bare feet in grass, the hand holding theirs, the food on their plate, the games they invent, the questions they ask. What fascinated me most was how deeply children are connected to the living world around them, and how much these ordinary moments matter.</p>
-    <p>I organized what I learned into <strong>six connected worlds</strong> to make the science easier to understand and turn it into playful ideas for everyday life.</p>
+    <p class="pick-ask">So what’s happening at your house today?</p>
+    <div class="pick" id="pick">
+      <div class="pick-chips" id="pick-chips" role="tablist" aria-label="Pick your moment"></div>
+      <article class="pick-card" id="pick-card" aria-live="polite"></article>
+      <div class="pick-foot">
+        <button type="button" class="pick-surprise" id="pick-surprise"><span aria-hidden="true">✦</span> Surprise me</button>
+        <a href="moments.html">See all the moments <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
   </section>
 
   <section class="wrap framework" aria-label="The six-world framework">
+    <div class="fw-intro">
+      <div class="kicker">Behind every idea</div>
+      <p>The more I read about <strong>what helps children thrive</strong>, the more I realized how much their early environment matters. These first years are a remarkable time of growth, when everyday experiences help shape their developing brains, bodies, and well-being.</p>
+      <p>Bare feet in grass, the hand holding theirs, the food on their plate, the games they invent, the questions they ask. What fascinated me most was how deeply children are connected to the living world around them, and how much these ordinary moments matter.</p>
+      <p>I organized what I learned into <strong>six connected worlds</strong> to make the science easier to understand and turn it into playful ideas for everyday life.</p>
+    </div>
     <div class="thread" id="thread">
       <img src="img/framework.webp" width="2048" height="683" alt="A hand-drawn line connecting six illustrations: a child hugging their belly, a sprout and a snail, bare feet on a log, a child in a cardboard rocket, an open eye under a star, and two hands reaching for each other.">
       <!-- clickable regions, left to right; percentages match the illustration -->
@@ -57,7 +69,6 @@
     <div class="caption" id="caption" aria-live="polite">
       <span class="hint">Follow the line. Tap a world to step inside.</span>
     </div>
-    <p class="door"><a href="moments.html">Or start with the moment you’re in: a rainy afternoon, a meltdown, a picky eater <span aria-hidden="true">→</span></a></p>
   </section>
 
   <section class="wrap worlds" id="worlds">
@@ -338,6 +349,8 @@ document.getElementById('apply').addEventListener('click', e => {
   e.currentTarget.textContent = 'Application form coming soon';
 });
 </script>
+<script src="js/moments-data.js"></script>
+<script src="js/picker.js"></script>
 <script src="js/signup.js"></script>
 </body>
 </html>
