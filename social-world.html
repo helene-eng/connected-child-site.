@@ -31,12 +31,10 @@
 #research .finding .n{background:var(--social);color:#fff}
 #research .feel,#research .pull{color:#8A4A1C}
 .research-close{max-width:860px;margin:64px auto 0;text-align:center;font-family:var(--hand);font-size:clamp(24px,2.7vw,32px);line-height:1.45;color:#8A4A1C;padding:34px 30px 28px;background:#FFFDF6;border-radius:28px 22px 30px 24px;box-shadow:0 10px 30px rgba(138,74,28,.10)}
-.lines{list-style:none;margin:6px 0 14px;padding:0;display:grid;gap:4px;font-family:var(--hand);font-size:21px;line-height:1.4;color:#8A4A1C}
-.ph{display:grid;place-items:center;min-height:220px;width:100%;border:2px dashed var(--acc,var(--line));border-radius:18px;background:rgba(255,253,246,.6);font-family:var(--hand);font-size:18px;color:var(--ink-soft);text-align:center;padding:18px}
 .try{margin:14px 0 0;padding:12px 16px;border-radius:4px 14px 14px 4px;border-left:4px solid var(--social);background:rgba(255,253,246,.8);font-size:16px;line-height:1.5;color:var(--ink)}
-.try b{display:block;font-family:var(--hand);font-weight:700;font-size:19px;color:#C4651F}
+.try b{display:block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#C4651F;margin-bottom:2px}
+.science a{color:var(--acc);font-weight:600;white-space:nowrap}
 .research-close p{margin:0}.research-close p+p{margin-top:12px}
-.say{font-family:var(--hand);font-size:22px;color:var(--ink);margin:4px 0 14px}
 </style>
 </head>
 <body>
@@ -90,7 +88,6 @@
       </div>
       <div class="side" style="display:grid;gap:16px;align-content:start;justify-items:center">
         <img src="img/soc-fort.webp" width="1100" height="674" alt="Illustration of four children building a stick fort together under a tree: one ties sticks with string, one adds a branch, one leans in to hold it steady, and a laughing girl sits inside." style="width:min(520px,100%)">
-        <p class="pull">We don’t just grow beside one another. We grow through one another.</p>
       </div>
     </div>
   </section>
@@ -100,191 +97,178 @@
       <div class="w-label">Researchers tell us</div>
       <h2 class="big">Eight things I learned about the world between us</h2>
       <div class="findings">
-
-        <article class="finding">
+        <article class="finding" id="f1">
           <div class="n">1</div>
           <div>
             <h3>We are wired for connection, from the very first look</h3>
             <div class="finding-body">
               <div>
-                <ul class="lines"><li>A baby looks. Someone looks back.</li><li>A baby makes a sound. Someone answers.</li><li>A small hand points. Another person follows.</li></ul>
-                <div class="prose"><p>Relationships are a fundamental part of how we grow. Everyday moments with caring, responsive adults help build the foundations for learning, managing emotions, and resilience.</p></div>
+                <div class="prose"><p>A baby looks at you and reacts to your face, your expressions, and the way you reply. When a child points at something, it’s their way of starting a conversation and seeing what you will say.</p><p>These little exchanges happen all day long, and they’re easy to overlook. But they are how a child learns that reaching out works. Over time, they help build the foundations for learning, for handling big feelings, and for bouncing back when things are hard.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>Psychologists describe the need to belong as a basic human need: we are driven to form close, lasting relationships, and we suffer when we can’t.</p>
-                  <p>For babies and young children, these back-and-forth moments are called “serve and return.” They help build the brain connections involved in communication, social development, and emotional well-being. In one study of 4- to 6-year-olds, children who had more back-and-forth conversations with adults showed more activity in a key language area of the brain. More on this in the <a href="inner-world.html#research">Inner World</a>.</p>
+                  <p>Psychologists describe the need to belong as a basic human need. We are driven to form close, lasting relationships, and we struggle when we can’t.</p>
+                  <p>In babies and young children, researchers call these back-and-forth moments “serve and return.” They help build the brain connections involved in communication, social development, and emotional well-being. In one study of 4- to 6-year-olds, children who had more back-and-forth conversations with adults showed more activity in a key language area of the brain. There’s more on this in the <a href="inner-world.html#research">Inner World</a>.</p>
                   <details class="src"><summary>Sources</summary><ul>
                     <li>Baumeister, R. F. &amp; Leary, M. R. (1995). The need to belong: Desire for interpersonal attachments as a fundamental human motivation. <em>Psychological Bulletin</em>, 117(3), 497–529.</li>
                     <li>National Scientific Council on the Developing Child (2004). <em>Young children develop in an environment of relationships</em> (Working Paper No. 1). Harvard University.</li>
                     <li>Romeo, R. R. et al. (2018). Beyond the 30-million-word gap: Children’s conversational exposure is associated with language-related brain function. <em>Psychological Science</em>, 29, 700–710.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>When your child shows you something, stop for a moment and answer. Those small back-and-forths add up.</p>
+                <p class="try"><b>Try this</b>When your child points or shows you something, stop for a moment and answer. Those little back-and-forths add up.</p>
               </div>
-              <div class="side"><img src="img/soc-look.webp" width="1000" height="508" alt="Illustration of a mother lying on the floor face to face with her baby, both smiling at each other."><p class="pull">When I reach outward, someone may answer.</p></div>
+              <div class="side"><img src="img/soc-look.webp" width="1000" height="508" alt="Illustration of a mother lying on the floor face to face with her baby, both smiling at each other."><p class="pull">I will reach outward and see what happens.</p></div>
             </div>
           </div>
         </article>
 
-        <article class="finding">
+        <article class="finding" id="f2">
           <div class="n">2</div>
           <div>
             <h3>Feeling safe gives us the courage to explore</h3>
             <div class="finding-body">
               <div>
-                <div class="prose"><p>A child discovers something extraordinary beneath a stone. For one quiet second, it belongs only to them. Then comes the shout: “Come and see!”</p><p>Secure relationships give children a place to explore from, and a place to come back to. That is where curiosity, confidence, and independence grow.</p></div>
+                <div class="prose"><p>I love watching kids lift a stone to see what’s underneath. They look, they wonder, and almost always they turn around and call: “Come and see!” They want to share what they found, and they want to know you’re still there.</p><p>Children explore more bravely when someone they trust is close by. That feeling of safety is what lets curiosity, confidence, and independence grow.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>Attachment researchers call a trusted caregiver a “secure base”: someone a child can venture out from, and return to when things feel too big.</p>
-                  <p>Large meta-analyses find that children with secure early attachments tend to get along better with others and have fewer behavior and emotional difficulties later on. The links are real but modest: attachment is one influence among many, not a destiny.</p>
+                  <p>Attachment researchers call a trusted caregiver a “secure base”: someone a child can venture out from, and come back to when things feel too big.</p>
+                  <p>Large reviews of many studies find that children with secure early attachments tend to get along better with others and have fewer behavior and emotional difficulties later on. The links are real but modest. Attachment is one influence among many, not a destiny.</p>
                   <details class="src"><summary>Sources</summary><ul>
                     <li>Bowlby, J. (1988). <em>A Secure Base: Parent–Child Attachment and Healthy Human Development</em>. Basic Books.</li>
                     <li>Groh, A. M., Fearon, R. M. P., van IJzendoorn, M. H., Bakermans-Kranenburg, M. J. &amp; Roisman, G. I. (2017). Attachment in the early life course: Meta-analytic evidence for its role in socioemotional development. <em>Child Development Perspectives</em>, 11(1), 70–76.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>Let them wander a little farther, and be easy to find when they come back to show you what they found.</p>
+                <p class="try"><b>Try this</b>Let them wander a little farther, and be easy to find when they come back to show you what they found.</p>
               </div>
-              <div class="side"><img src="img/soc-climb.webp" width="1000" height="564" alt="Illustration of a girl crouching on a rock, reaching down to help a younger boy with a yellow backpack climb up, mountains and pine trees behind them."><p class="pull">Wonder may begin inside one child. But joy grows when someone turns toward it.</p></div>
+              <div class="side"><img src="img/soc-climb.webp" width="1000" height="564" alt="Illustration of a girl crouching on a rock, reaching down to help a younger boy with a yellow backpack climb up, mountains and pine trees behind them."><p class="pull">Wonder can start with one child, but it’s even better when someone comes to look.</p></div>
             </div>
           </div>
         </article>
 
-        <article class="finding">
+        <article class="finding" id="f3">
           <div class="n">3</div>
           <div>
             <h3>Children learn to calm down with us before they can do it alone</h3>
             <div class="finding-body">
               <div>
-                <div class="prose"><p>When feelings become bigger than a child’s ability to manage them, they often need someone calm nearby. In my experience:</p></div>
-                <ul class="lines"><li>Sometimes it is a hug.</li><li>Sometimes it is fewer words.</li><li>Sometimes it is staying close without fixing.</li></ul>
+                <div class="prose"><p>When a feeling gets too big, young children often can’t calm themselves down yet. They need someone calm nearby.</p><p>In my experience, sometimes that means a hug, sometimes fewer words, and sometimes just staying close without trying to fix anything. Little by little, they learn to do on their own what we first did together.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>Researchers call this “co-regulation”: the support caregivers offer through presence, responsiveness, and structure. Over time, these shared experiences give children practice managing their emotions themselves.</p>
+                  <p>Researchers call this “co-regulation”: the support caregivers give through their presence, their responses, and the structure they provide. Over time, these shared moments give children practice managing their emotions themselves.</p>
                   <details class="src"><summary>Source</summary><ul>
                     <li>Paley, B. &amp; Hajal, N. J. (2022). Conceptualizing emotion regulation and coregulation as family-level phenomena. <em>Clinical Child and Family Psychology Review</em>, 25, 19–43.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>Next meltdown, move closer and lower your voice before you say anything.</p>
+                <p class="try"><b>Try this</b>Next meltdown, move closer and lower your voice before you say anything.</p>
               </div>
-              <div class="side"><img src="img/soc-calm.webp" width="1000" height="572" alt="Illustration of a father sitting cross-legged on the ground beside his crying toddler, resting a calm hand on the child’s shoulder."><p class="pull">Our calm cannot always make a child calm. But it can offer somewhere safe to return.</p></div>
+              <div class="side"><img src="img/soc-calm.webp" width="1000" height="572" alt="Illustration of a father sitting cross-legged on the ground beside his crying toddler, resting a calm hand on the child’s shoulder."><p class="pull">Our calm can’t always make a child calm, but it gives them somewhere safe to come back to.</p></div>
             </div>
           </div>
         </article>
 
-        <article class="finding">
+        <article class="finding" id="f4">
           <div class="n">4</div>
           <div>
             <h3>Playing together teaches us how to live together</h3>
             <div class="finding-body">
               <div>
-                <div class="prose"><p>Two children can meet without knowing much about one another and begin with: “Do you want to play?”</p><p>Then come the real questions. Is this still fun? Whose turn is it? What happens when two people both want to be the dragon? In shared play, children practice negotiating, cooperating, working out conflicts, and making room for someone who sees things differently.</p></div>
+                <div class="prose"><p>Two kids who barely know each other can start with one question: “Do you want to play?” Then the real work begins. Is this still fun? Whose turn is it? What happens when you both want to be the dragon?</p><p>Nobody calls it a lesson, but that’s exactly what it is. In play, children learn to negotiate, share, work things out, and make room for someone who sees things differently.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>Pediatricians describe play as a place where children practice language, planning, working together, managing their emotions, and connecting with others.</p>
+                  <p>Pediatricians describe play as the place where children practice language, planning, working together, managing their emotions, and connecting with others.</p>
                   <p>Laughter looks for company, too. In a small study, preschoolers watching funny cartoons laughed about eight times as much when other children were watching with them as when they watched alone.</p>
                   <details class="src"><summary>Sources</summary><ul>
                     <li>Yogman, M. et al. &amp; AAP Committee on Psychosocial Aspects of Child and Family Health (2018). The power of play: A pediatric role in enhancing development in young children. <em>Pediatrics</em>, 142(3), e20182058.</li>
                     <li>Addyman, C., Fogelquist, C., Levakova, L. &amp; Rees, S. (2018). Social facilitation of laughter and smiles in preschool children. <em>Frontiers in Psychology</em>, 9, 1048.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>Before stepping in to settle whose turn it is, wait a moment. Let them try to work it out, and help when someone really needs it.</p>
+                <p class="try"><b>Try this</b>Before stepping in to settle whose turn it is, wait a moment. Let them try to work it out, and help when someone really needs it.</p>
               </div>
-              <div class="side"><img src="img/soc-tug.webp" width="1000" height="491" alt="Illustration of four children laughing as they play tug-of-war on the grass, a red bandana tied at the middle of the rope."><ul class="lines"><li>Some children love a crowd.</li><li>Some prefer one trusted companion.</li><li>Some need time to watch before joining.</li></ul></div>
+              <div class="side"><img src="img/soc-tug.webp" width="1000" height="491" alt="Illustration of four children laughing as they play tug-of-war on the grass, a red bandana tied at the middle of the rope."><p class="pull">Some kids love a crowd, some prefer one good friend, and some need to watch for a while before they join in.</p></div>
             </div>
           </div>
         </article>
 
-        <article class="finding">
+        <article class="finding" id="f5">
           <div class="n">5</div>
           <div>
             <h3>We discover ourselves through others</h3>
             <div class="finding-body">
               <div>
-                <div class="prose"><p>My daughter reminds me that seeing people is an active gift. It is noticing that someone has become quieter. Understanding that toughness can hide hurt. Recognizing that someone may need encouragement, protection, or simply the right outfit to feel like themselves.</p><p>Through others, children learn who they are, what they feel, and that someone else may see the world differently.</p></div>
+                <div class="prose"><p>My daughter reminds me that really seeing people is a gift. She notices when someone has gone quiet. She understands that acting tough can hide hurt. She knows when a friend needs encouragement, a little protection, or simply the right outfit to feel like themselves.</p><p>It’s through other people that children figure out who they are and what they feel, and discover that someone else may see the world very differently.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>When parents talk with children about thoughts and feelings (“She looks worried.” “He thought the box was empty.”), children tend to get better at understanding other people’s minds and emotions. A meta-analysis found this link across many studies.</p>
-                  <p>Brothers and sisters help too. In a classic study, preschoolers from larger families were more likely to understand that someone else can believe something different from what they know.</p>
+                  <p>When parents talk with children about thoughts and feelings (“She looks worried.” “He thought the box was empty.”), children tend to get better at understanding other people’s minds and emotions. A review of many studies found this link again and again.</p>
+                  <p>Brothers and sisters help too. In a classic study, preschoolers with more siblings were more likely to understand that someone else can believe something different from what they know.</p>
                   <details class="src"><summary>Sources</summary><ul>
                     <li>Tompkins, V., Benigno, J. P., Kiger Lee, B. &amp; Wright, B. M. (2018). The relation between parents’ mental state talk and children’s social understanding: A meta-analysis. <em>Social Development</em>, 27(2), 223–246.</li>
                     <li>Perner, J., Ruffman, T. &amp; Leekam, S. R. (1994). Theory of mind is contagious: You catch it from your sibs. <em>Child Development</em>, 65(4), 1228–1238.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>Wonder out loud about what other people think and feel, in a book, at the park, or at the table: “Why do you think she looks worried?”</p>
+                <p class="try"><b>Try this</b>Wonder out loud about what other people think and feel, in a book, at the park, or at the dinner table: “Why do you think she looks worried?”</p>
               </div>
-              <div class="side">
-                <img src="img/soc-seen.webp" width="1000" height="596" alt="Illustration of a girl sitting on the grass beside a quieter friend, her arm around her shoulders, smiling and encouraging her.">
-                <p class="pull">Another person does not have to be the same to be one of us.</p>
-              </div>
+              <div class="side"><img src="img/soc-seen.webp" width="1000" height="596" alt="Illustration of a girl sitting on the grass beside a quieter friend, her arm around her shoulders, smiling and encouraging her."><p class="pull">Someone doesn’t have to be like us to be one of us.</p></div>
             </div>
           </div>
         </article>
 
-        <article class="finding">
+        <article class="finding" id="f6">
           <div class="n">6</div>
           <div>
             <h3>Warmth and limits can go together</h3>
             <div class="finding-body">
               <div>
-                <p class="say">“You are very angry. I won’t let you hit.”</p>
-                <div class="prose"><p>Our tone, our words, and our faces tell children how safe they are with us. Children need boundaries and guidance. They also need chances to think, make choices, disagree, and develop their own judgment.</p></div>
+                <div class="prose"><p>“You are very angry. I won’t let you hit.” I like this kind of sentence because it does two things at once. It tells my child I understand how they feel, and it still holds the line.</p><p>Our tone, our words, and our faces tell children how safe they are with us. They need boundaries and guidance, and they also need room to think, make choices, disagree, and develop their own judgment.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>A large meta-analysis of parenting studies found that warmth, clear rules with follow-through, and giving children room to decide were linked to fewer behavior problems. Harsh control (like yelling and threats) and psychological control (like guilt, shame, or withdrawing affection) had the strongest links to more. The links are small to moderate, and they run both ways: children’s behavior shapes parenting too.</p>
-                  <p>“Autonomy-supportive” parents still set limits. They explain the reasons, acknowledge how the child feels, and offer real choices where they can.</p>
+                  <p>A large review of parenting studies found that warmth, clear rules with follow-through, and giving children room to decide were linked to fewer behavior problems. Harsh control (like yelling and threats) and psychological control (like guilt, shame, or withdrawing affection) had the strongest links to more. Each link is small, and they run both ways: children’s behavior shapes parenting too.</p>
+                  <p>Researchers call the alternative “autonomy-supportive” parenting. These parents still set limits, but they explain the reasons, acknowledge how the child feels, and offer real choices where they can.</p>
                   <details class="src"><summary>Sources</summary><ul>
                     <li>Pinquart, M. (2017). Associations of parenting dimensions and styles with externalizing problems of children and adolescents: An updated meta-analysis. <em>Developmental Psychology</em>, 53(5), 873–932.</li>
                     <li>Joussemet, M., Landry, R. &amp; Koestner, R. (2008). A self-determination theory perspective on parenting. <em>Canadian Psychology</em>, 49(3), 194–200.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>Hold the limit, say why, and offer a choice inside it: “It’s bedtime, because your body needs rest. Do you want to walk or hop to bed?”</p>
+                <p class="try"><b>Try this</b>Hold the limit, say why, and offer a choice inside it: “It’s bedtime, because your body needs rest. Do you want to walk or hop to bed?”</p>
               </div>
-              <div class="side">
-                <img src="img/soc-limits.webp" width="900" height="747" alt="Illustration of a mother sitting on the floor with her arm around her son, raising one finger as she explains something, while he looks up at her and smiles." style="width:min(300px,100%)">
-                <p class="pull">Warmth and boundaries can live in the same sentence.</p>
-              </div>
+              <div class="side"><img src="img/soc-limits.webp" width="900" height="747" alt="Illustration of a mother sitting on the floor with her arm around her son, raising one finger as she explains something, while he looks up at her and smiles." style="width:min(300px,100%)"><p class="pull">Warmth and boundaries can live in the same sentence.</p></div>
             </div>
           </div>
         </article>
 
-        <article class="finding">
+        <article class="finding" id="f7">
           <div class="n">7</div>
           <div>
             <h3>Relationships can be repaired after conflict</h3>
             <div class="finding-body">
               <div>
-                <div class="prose"><p>Our instinct may be to finish the discomfort quickly: “Say sorry.” But a hurried apology can end the conversation without repairing the relationship.</p><p>Repair takes a little more: noticing what happened, understanding how it affected the other person, and thinking together about what is needed now. And it works both ways. Parents get it wrong sometimes too.</p></div>
+                <div class="prose"><p>When kids fight, our first instinct is often to end it fast: “Say sorry.” But a rushed apology can close the conversation without actually fixing anything.</p><p>Repair takes a little more time: talking about what happened, how it made the other person feel, and what we can do now. And it goes both ways. We get it wrong as parents too, and coming back to say so teaches our kids as much as anything.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>Researchers who film parents and babies see that everyday moments fall out of sync often, and then find their way back. Those small, repeated repairs seem to teach babies that a relationship can survive a mismatch, and help build trust. Children don’t need relationships without conflict. They need chances to repair.</p>
+                  <p>Researchers who film parents and babies see that everyday moments fall out of sync often, and then find their way back. Those small, repeated repairs seem to teach babies that a relationship can survive a mismatch, and they help build trust. Children don’t need relationships without conflict. They need chances to repair.</p>
                   <details class="src"><summary>Sources</summary><ul>
                     <li>Tronick, E. &amp; Beeghly, M. (2011). Infants’ meaning-making and the development of mental health problems. <em>American Psychologist</em>, 66(2), 107–119.</li>
                     <li>Beeghly, M. &amp; Tronick, E. (2011). Early resilience in the context of parent–infant relationships: A social developmental perspective. <em>Current Problems in Pediatric and Adolescent Health Care</em>, 41(7), 197–201.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>Once everyone is calm, go back to the hard moment together, including the ones where you were the one who got it wrong.</p>
+                <p class="try"><b>Try this</b>Once everyone is calm, go back to the hard moment together, including the ones where you were the one who got it wrong.</p>
               </div>
-              <div class="side"><img src="img/soc-repair.webp" width="900" height="607" alt="Illustration of two friends sitting side by side on the grass after a game, heads leaning together and eyes closed, a soccer ball beside them." style="width:min(320px,100%)"><p class="pull">I didn’t like what happened. I am still here. Let’s try again.</p></div>
+              <div class="side"><img src="img/soc-repair.webp" width="900" height="607" alt="Illustration of two friends sitting side by side on the grass after a game, heads leaning together and eyes closed, a soccer ball beside them." style="width:min(320px,100%)"><p class="pull">I didn’t like what happened, but I’m still here. Let’s try again.</p></div>
             </div>
           </div>
         </article>
 
-        <article class="finding">
+        <article class="finding" id="f8">
           <div class="n">8</div>
           <div>
             <h3>We thrive when we contribute, not just when we receive</h3>
             <div class="finding-body">
               <div>
-                <div class="prose"><p>Contributing can take different forms. My oldest son is good at bringing people together to do something fun. My youngest reads the team and the game on the field. He sees how he can complement what others are doing.</p><p>Having chances to help, to care for others, and to make a real contribution can nurture a sense of purpose and belonging.</p></div>
+                <div class="prose"><p>Contributing can take different forms. My oldest son is good at bringing people together to do something fun. My youngest reads the team and the game on the field. He sees how he can complement what others are doing.</p><p>Kids want to be useful, and they light up when their help really matters. Having a real part to play, at home, on a team, or with friends, gives them a sense of purpose and of belonging.</p></div>
                 <details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary>
-                  <p>Helping starts early. In a classic experiment, 18-month-olds spontaneously helped an adult who had dropped something or couldn’t open a cabinet, with no reward and no request.</p>
+                  <p>Helping starts early. In a classic experiment, 18-month-olds helped an adult who had dropped something, or who couldn’t open a cabinet because his hands were full, without being asked and without any reward.</p>
                   <p>Giving feels good, too. Toddlers under two looked happier giving treats away than receiving them, and happiest when they gave away their own.</p>
-                  <p>And children can work as a team. In a study of 240 children aged 6 to 10 in Germany and India, most small groups kept contributing to a shared goal to the end, even when it cost each child a little.</p>
+                  <p>And children can work as a team. In a study of 240 children aged 6 to 10 in Germany and India, most small groups kept contributing to a shared goal until the end, even when it cost each child a little.</p>
                   <details class="src"><summary>Sources</summary><ul>
                     <li>Warneken, F. &amp; Tomasello, M. (2006). Altruistic helping in human infants and young chimpanzees. <em>Science</em>, 311(5765), 1301–1303.</li>
                     <li>Aknin, L. B., Hamlin, J. K. &amp; Dunn, E. W. (2012). Giving leads to happiness in young children. <em>PLoS ONE</em>, 7(6), e39211.</li>
                     <li>Kanngiesser, P., Sunderarajan, J., Hafenbrädl, S. &amp; Woike, J. K. (2024). Children sustain cooperation in a threshold public-goods game even when seeing others’ outcomes. <em>Psychological Science</em>, 35(10), 1094–1107.</li>
                   </ul></details>
                 </details>
-                <p class="try"><b>Try</b>Give them a real job, not a pretend one: setting the table, feeding the dog, helping a younger sibling get ready.</p>
+                <p class="try"><b>Try this</b>Give them a real job, not a pretend one: setting the table, feeding the dog, helping a younger sibling get ready.</p>
               </div>
-              <div class="side">
-                <img src="img/soc-garden.webp" width="1000" height="563" alt="Illustration of three children working in a vegetable garden together: one holds up a ripe tomato, one plants a seedling, and one waters the bed.">
-                <p class="pull">Sometimes it looks bold. Sometimes it looks observant. Sometimes it looks like moving over on the bench.</p>
-              </div>
+              <div class="side"><img src="img/soc-garden.webp" width="1000" height="563" alt="Illustration of three children working in a vegetable garden together: one holds up a ripe tomato, one plants a seedling, and one waters the bed."><p class="pull">Sometimes contributing looks bold. Sometimes it looks like noticing. And sometimes it looks like moving over on the bench to make room.</p></div>
             </div>
           </div>
         </article>
@@ -306,7 +290,7 @@
         <p>At a friend’s house, children discover different foods, rules, traditions, and ways of doing things. Their own way becomes one way among many.</p>
         <p>We were never supposed to be every person our children will need. Our role is to help them find their people, and discover the kind of person they can be for others.</p>
         <p class="pull">Make room for a “we.”</p>
-        <p>It’s also where my bigger hope begins: what I call <a href="index.html#why">“The Connected I.”</a></p>
+        <p>This is also where my bigger hope for the future begins, what I call <a href="index.html#why">“The Connected I.”</a></p>
       </div>
       <img src="img/soc-baking.webp" width="1100" height="632" alt="Illustration of a grandmother baking with two grandchildren: she stirs a big bowl while a girl cracks an egg into it and a boy leans on the counter, laughing.">
     </div>
@@ -317,8 +301,8 @@
       <div class="ex-head">
         <div class="ex-title">
           <div class="ex-kicker">Fun activities</div>
-          <h2>Laugh. Listen. Make something that needs everyone.</h2>
-          <p class="ex-sub">Little ways to laugh, listen, gather, contribute, and feel part of a “we.” Start with one, and let your family make it its own.</p>
+          <h2>Let’s find ways to laugh, play, and make things together.</h2>
+          <p class="ex-sub">These are a few of our favorite ways to feel part of a “we.” Start with one, and let your family make it its own.</p>
         </div>
       </div>
       <nav class="ex-menu" aria-label="Activities on this page" style="--cols:3"><a href="#act-beat" class="m1"><b>1</b>Find the same beat</a><a href="#act-story" class="m2"><b>2</b>Your family, your story</a><a href="#act-team" class="m3"><b>3</b>Create a family dream team</a><a href="#act-everyone" class="m4"><b>4</b>Make something that needs everyone</a><a href="#act-strange" class="m1"><b>5</b>Let the strange little things add up</a></nav>
@@ -327,11 +311,12 @@
         <div class="l-art"><img src="img/soc-beat.webp" width="1100" height="620" alt="Illustration of a family improv orchestra on the floor: a girl in a yellow sweater conducts with a wooden spoon raised high while her parents clap and two children drum on upside-down pots, everyone laughing."></div>
         <div class="l-body"><div class="l-num">Activity 1</div>
           <h3>Find the same beat</h3>
-          <p class="l-tag">One person starts a rhythm. Everyone joins.</p>
+          <p class="l-tag">One person starts a rhythm, and everyone joins in.</p>
           <p>My friend Jess once became the conductor at a retreat. It was impromptu, a little chaotic, and so much fun. Within minutes, everyone felt part of something we were making together.</p>
           <div class="facts"><div><span>You’ll need</span>Wooden spoons, pots, containers, or just hands and feet</div><div><span>Where</span>The kitchen, the living room, a campfire</div></div>
           <h4 class="l-h">Start an improv orchestra</h4>
           <ol class="steps4"><li><b>Start a beat</b>Clap, snap, stomp, or tap a spoon on a pot. Keep it simple enough to copy.</li><li><b>Everyone joins</b>Each person adds their own sound on top of the beat.</li><li><b>Choose a conductor</b>The conductor makes the orchestra louder, softer, faster, slower, or brings the whole room to sudden silence.</li><li><b>Pass the baton</b>Who gets the first beat next time?</li></ol>
+                  <div class="science"><b>The science bit</b> Laughter looks for company. In one small study, preschoolers laughed about eight times as much watching cartoons with other children as watching alone. Making noise together works the same way. <a href="#f4">See finding 4</a></div>
         </div>
       </article>
 
@@ -339,11 +324,12 @@
         <div class="l-art"><img src="img/soc-crest.webp" width="1100" height="620" alt="Illustration of a family of five around a table drawing their family crest together, with mountains, books, a campfire, waves, and a heart inside the shield."></div>
         <div class="l-body"><div class="l-num">Activity 2</div>
           <h3>Your family, your story</h3>
-          <p class="l-tag">Families are like teams.</p>
-          <p>You can create special traditions that help everyone feel they belong, today and for years to come. Songs, symbols, and rituals help us remember what matters most.</p>
+          <p class="l-tag">Little traditions that are only yours.</p>
+          <p>Every family can have its own song, its own symbol, its own way of celebrating. They don’t need to be big. I love the idea that these are the things our kids will remember, and maybe pass on one day.</p>
           <div class="facts"><div><span>You’ll need</span>Paper, markers, and a few minutes around the table</div><div><span>Time</span>One evening, then whenever a birthday comes around</div></div>
           <h4 class="l-h">Three family traditions to start</h4>
           <ol class="steps4"><li><b>Create a family crest</b>What matters to us? What do we love to do together? Turn your ideas into a symbol for your family.</li><li><b>Write a family song</b>It can be silly, sweet, or loud. Include the things that make your family, your family.</li><li><b>Celebrate birthdays in a special way</b>Try a ritual that is just for your family: a special meal, a nature adventure, a granting of wishes, or sharing something we love about you.</li></ol>
+                  <div class="science"><b>The science bit</b> Feeling that we belong is a basic human need. A crest, a song, or a birthday ritual gives children something they can see and hear that says: this is us, and you are part of it. <a href="#f1">See finding 1</a></div>
         </div>
       </article>
 
@@ -351,12 +337,13 @@
         <div class="l-art"><img src="img/soc-expedition.webp" width="1100" height="619" alt="Illustration of a family on a flashlight expedition up a rocky trail: a parent reads the map, a child leads with a flashlight and headlamp, and the dog trots along in a red bandana."></div>
         <div class="l-body"><div class="l-num">Activity 3</div>
           <h3>Create a family dream team</h3>
-          <p class="l-tag">Every family has unique strengths.</p>
-          <p>Families don’t have to be perfect to be powerful. When we bring our own gifts, we can do more together than we can alone.</p>
+          <p class="l-tag">Everyone is good at something different.</p>
+          <p>In every family, someone has the ideas, someone builds, someone keeps everyone laughing, and someone always remembers the snacks. Give the whole family a mission, and you’ll see it.</p>
           <div class="facts"><div><span>You’ll need</span>A mission and everyone in the house</div><div><span>Time</span>One afternoon this week</div></div>
           <h4 class="l-h">Plan your mission together</h4>
           <ol class="steps4"><li><b>Pick a mission</b>Build a backyard camp, plan a secret picnic, turn the living room into a restaurant, organize a flashlight expedition, or invent your own.</li><li><b>Hand out the roles</b>Who has ideas? Who builds? Who finds supplies? Who keeps everyone laughing? Who remembers the snacks? Who helps when things get tricky?</li><li><b>Name each person’s gift</b>What makes each of you special on the team?</li></ol>
-          <div class="science"><b>The science bit</b> Even children as young as six can keep working toward a shared goal, talking it through and adjusting as they go, when the goal is clear and needs everyone.</div>
+          
+                  <div class="science"><b>The science bit</b> Children as young as six can keep working toward a shared goal, talking it through and adjusting as they go, even when it costs them a little. A clear mission that needs everyone brings that out. <a href="#f8">See finding 8</a></div>
         </div>
       </article>
 
@@ -364,12 +351,13 @@
         <div class="l-art"><img src="img/soc-dragon.webp" width="1100" height="619" alt="Illustration of a family building a giant cardboard dragon together: one parent tapes a leg, a child adds paper spikes, a girl cuts out green scales, and the other parent paints red spots."></div>
         <div class="l-body"><div class="l-num">Activity 4</div>
           <h3>Make something that needs everyone</h3>
-          <p class="l-tag">Together we make more than we could alone.</p>
-          <p>The best teams are not made of people who are good at the same things. Different ideas, different strengths.</p>
+          <p class="l-tag">Pick a project that’s a little too big for one person.</p>
+          <p>Some things are more fun, or only possible, when everyone has a part. The best part is often what nobody planned.</p>
           <div class="facts"><div><span>You’ll need</span>Paper, paint, tape, blankets, cushions, or a giant cardboard box</div><div><span>Where</span>The kitchen table or the living-room floor</div></div>
           <h4 class="l-h">Three ways to make it together</h4>
           <ol class="steps4"><li><b>Draw one creature together</b>Fold paper into sections. One person draws the head, another the body, others the legs, without seeing what came before. Open it together.</li><li><b>Build a two-person invention</b>Choose something awkward to do alone: a blanket fort, a cushion bridge, or moving a giant cardboard box. Give each person a necessary role.</li><li><b>Paint a shared sky</b>Tape sheets together. Everyone paints from a different corner toward the center. What happens when the weather systems meet?</li></ol>
-          <div class="science"><b>The science bit</b> Preschoolers laughed about eight times as much watching cartoons with other children as watching alone. Fun really is better shared.</div>
+          
+                  <div class="science"><b>The science bit</b> Pediatricians describe play as practice for planning, working together, and managing big feelings. A project that’s too big for one person asks for all three at once. <a href="#f4">See finding 4</a></div>
         </div>
       </article>
 
@@ -377,11 +365,12 @@
         <div class="l-art"><img src="img/soc-snow.webp" width="1100" height="618" alt="Illustration of a family outside in their pajamas on a snowy night: a girl catches snowflakes on her tongue, a boy rolls a snowball, the dog looks up, and the parents laugh, with the lit house window behind them."></div>
         <div class="l-body"><div class="l-num">Activity 5</div>
           <h3>Let the strange little things add up</h3>
-          <p class="l-tag">The most meaningful traditions often start by accident.</p>
-          <p>That is how an ordinary family slowly becomes a world of its own.</p>
+          <p class="l-tag">The best traditions often start by accident.</p>
+          <p>A silly word one of the kids made up. A story we keep retelling. A rule nobody remembers inventing. Over time, these little things turn a family into a world of its own.</p>
           <div class="facts"><div><span>You’ll need</span>Nothing but a good memory, and a notebook to keep it</div><div><span>Time</span>Every day, little by little</div></div>
           <h4 class="l-h">Three ways to start</h4>
           <ol class="steps4"><li><b>Invent a family language</b>Keep children’s invented words. Give favorite meals secret names. Name the old car. Turn everyday mishaps into expressions nobody else understands.</li><li><b>Turn family history into legends</b>Give the best stories official names: The Great Christmas Tree Collapse. The Vacation When Everyone Got Lost Except the Dog. Retell them. Let younger children illustrate them.</li><li><b>Have an adventure rule</b>If the first snow falls after dark, go outside in pajamas. If you spot a rainbow, take the long way home. If the power goes out, it becomes flashlight-story night.</li></ol>
+                  <div class="science"><b>The science bit</b> When families talk about what people thought and felt, children get better at understanding other people’s minds and emotions. Retelling a family legend, and how everyone felt when it happened, is a lovely way to do it. <a href="#f5">See finding 5</a></div>
         </div>
       </article>
 
