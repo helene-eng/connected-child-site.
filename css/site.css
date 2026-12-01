@@ -56,6 +56,10 @@ h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.12;text-wrap:b
 .caption .desc{font-family:var(--hand);font-size:20px;color:var(--ink-soft)}
 .caption .hint{font-family:var(--hand);font-size:20px;color:var(--ink-soft)}
 
+.door{text-align:center;margin:10px 0 0}
+.door a{display:inline-block;font-weight:600;text-decoration:none;background:#fffdf6;border:1.5px solid var(--line);border-radius:999px;padding:10px 20px}
+.door a:hover{border-color:var(--orange);color:var(--orange)}
+
 /* world cards */
 .worlds{padding:40px 0 72px}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px}
