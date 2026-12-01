@@ -298,7 +298,7 @@
           <label class="check" for="newworld"><input id="newworld" type="checkbox"> Tell me when a new world opens</label>
           <button type="submit">Join and send my pack</button>
           <p class="thanks" id="thanks" aria-live="polite"></p>
-          <p class="fine">One email a month. Unsubscribe anytime.</p>
+          <p class="fine">One short note a week. Unsubscribe anytime.</p>
         </form>
       </div>
       <div class="panel" id="contribute">
@@ -308,7 +308,8 @@
         <ul class="kinds">
           <li>an idea</li><li>research</li><li>a discovery</li><li>an activity</li><li>inspiration worth passing along</li>
         </ul>
-        <a class="contrib-btn" href="#contribute" id="apply">Apply to contribute</a>
+        <a class="contrib-btn" href="mailto:helene@theconnectedchildfieldnotes.com?subject=I%27d%20like%20to%20contribute%20a%20field%20note&amp;body=Hi%20Helene%2C%0A%0AI%27d%20love%20to%20contribute%20to%20the%20Connected%20Child%20Collective.%0A%0AMy%20name%20and%20role%3A%0A%0AMy%20background%20or%20credentials%3A%0A%0AThe%20idea%2C%20study%2C%20or%20activity%20I%27d%20like%20to%20share%20%28a%20few%20lines%29%3A%0A%0AWhich%20world%20it%20fits%20%28Inner%2C%20Living%2C%20Moving%2C%20Imagined%2C%20Wondering%2C%20Social%29%2C%20if%20you%20know%3A%0A%0AA%20link%20to%20my%20work%20%28website%2C%20publication%2C%20or%20social%29%3A%0A%0AThank%20you%21%0A" id="apply">Apply to contribute</a>
+        <p class="criteria">Or write to <a href="mailto:helene@theconnectedchildfieldnotes.com">helene@theconnectedchildfieldnotes.com</a>.</p>
         <p class="criteria"><strong>How we choose field notes:</strong> each one is rooted in evidence or real expertise, sparks something families can try or see differently, and fits the six worlds and our belief that children thrive through connection.</p>
       </div>
     </div>
@@ -365,10 +366,6 @@ document.querySelectorAll('a[data-world]').forEach(a => {
   });
 });
 
-document.getElementById('apply').addEventListener('click', e => {
-  e.preventDefault();
-  e.currentTarget.textContent = 'Application form coming soon';
-});
 </script>
 <script src="js/signup.js"></script>
 </body>
