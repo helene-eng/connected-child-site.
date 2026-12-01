@@ -51,7 +51,7 @@
       <a class="spot" data-world="moving"    href="moving-world.html"    style="left:32%;width:16%"   aria-label="The Moving World"></a>
       <a class="spot" data-world="imagined"  href="imagined-world.html"  style="left:48%;width:17.5%" aria-label="The Imagined World"></a>
       <a class="spot" data-world="wondering" href="#signup"              style="left:66%;width:14.5%" aria-label="The Wondering World, opening soon"></a>
-      <a class="spot" data-world="social"    href="#signup"              style="left:81.5%;width:18%" aria-label="The Social World, opening soon"></a>
+      <a class="spot" data-world="social"    href="social-world.html"    style="left:81.5%;width:18%" aria-label="The Social World"></a>
     </div>
     <div class="caption" id="caption" aria-live="polite">
       <span class="hint">Follow the line. Tap a world to step inside.</span>
@@ -112,15 +112,16 @@
           <span class="soon-label">Opening soon</span>
         </div>
       </div>
-      <div class="card social soon" data-world="social">
+      <a class="card social" data-world="social" href="social-world.html">
         <img src="img/social.webp" alt="" width="96" height="96">
         <div>
           <div class="num">World six</div>
           <h3>The Social World</h3>
           <p class="what">Affection, love, friendship, laughter, family, and community</p>
-          <span class="soon-label">Opening soon</span>
+          <p class="tag">A world made between us.</p>
+          <span class="go">Explore →</span>
         </div>
-      </div>
+      </a>
     </div>
   </section>
 
@@ -257,6 +258,7 @@
               <option value="living">The Living World</option>
               <option value="moving">The Moving World</option>
               <option value="imagined">The Imagined World</option>
+              <option value="social">The Social World</option>
             </select>
           </div>
           <label class="check" for="newworld"><input id="newworld" type="checkbox"> Tell me when a new world opens</label>
@@ -288,14 +290,14 @@
 
 <script>
 // Pages that exist so far. Add a world here once its page is published.
-const BUILT = ['inner','living','moving','imagined'];
+const BUILT = ['inner','living','moving','imagined','social'];
 const WORLDS = {
   inner:{name:"The Inner World",desc:"brain connections, microbiome, and developing biological systems",open:true},
   living:{name:"The Living World",desc:"soil, plants, animals, water, and weather",open:true},
   moving:{name:"The Moving World",desc:"running, climbing, balancing, building, and falling",open:true},
   imagined:{name:"The Imagined World",desc:"play, stories, and possibilities",open:true},
   wondering:{name:"The Wondering World",desc:"questions, attention, and discovery",open:false},
-  social:{name:"The Social World",desc:"affection, love, friendship, laughter, family, and community",open:false}
+  social:{name:"The Social World",desc:"affection, love, friendship, laughter, family, and community",open:true}
 };
 const cap = document.getElementById('caption');
 const thread = document.getElementById('thread');
