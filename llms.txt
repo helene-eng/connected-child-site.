@@ -1,0 +1,30 @@
+# The Connected Child Field Notes
+
+> A field journal by Helene, a mom of three, about what helps children thrive. It is organized into six connected worlds (Inner, Living, Moving, Imagined, Wondering, Social). Each world explains what researchers have found in plain language, with sources, and turns it into activities families can try. Written for parents and caregivers, not as medical advice.
+
+Every research claim on the site links to its source on the Sources page. Where evidence is early or observational, the pages say so.
+
+## The worlds
+- [The Inner World](https://theconnectedchildfieldnotes.com/inner-world.html): World one of The Connected Child Field Notes: what researchers tell us about the developing brain, the microbiome, food, and growing systems, what it changed at home, and ideas to try together.
+- [The Living World](https://theconnectedchildfieldnotes.com/living-world.html): World two of The Connected Child Field Notes: what researchers tell us about nature, attention, learning, and belonging, what it changed at home, and fun activities to try outside.
+- [The Moving World](https://theconnectedchildfieldnotes.com/moving-world.html): World three of The Connected Child Field Notes: what researchers tell us about movement, balance, thinking, and confidence, what it changed at home, and fun activities to get moving.
+- [The Imagined World](https://theconnectedchildfieldnotes.com/imagined-world.html): World four of The Connected Child Field Notes: what researchers tell us about pretend play, stories, and imagination, what it changed at home, and fun activities to open a secret door together.
+- [The Social World](https://theconnectedchildfieldnotes.com/social-world.html): World six of The Connected Child Field Notes: what researchers tell us about how children grow through relationships: feeling safe, calming down together, play, belonging, repair, and contributing, what it changed at home, and fun activities that need everyone.
+
+## Everyday moments (start here for practical questions)
+- [Start with your moment](https://theconnectedchildfieldnotes.com/moments.html): Rainy afternoon, big meltdown, picky eater, siblings fighting? Start with the moment you are living and find an idea to try, and the research behind it.
+- [Activities for grandparents and grandkids](https://theconnectedchildfieldnotes.com/moments/activities-for-grandparents-and-grandkids.html): Grandparents carry the best stories. Two activities that give them a reason to tell them, and why children discover themselves through others.
+- [My child won’t try new foods: make tasting a game](https://theconnectedchildfieldnotes.com/moments/child-wont-try-new-foods.html): Picky eater? Forget the clean plate. Two playful ways to make tasting about noticing, and why a varied plate matters.
+- [How to slow down family dinner and get kids talking](https://theconnectedchildfieldnotes.com/moments/family-dinner-conversation-with-kids.html): Slow one meal down and let the food start the conversation. A spice adventure for the table, and why back-and-forth talk builds the brain.
+- [Kids sitting all day? Fun ways to get them moving](https://theconnectedchildfieldnotes.com/moments/fun-ways-to-get-kids-moving-indoors.html): Bodies want to move. Two silly, screen-free movement games, and why the body is part of how children learn.
+- [How to help a shy child join in](https://theconnectedchildfieldnotes.com/moments/how-to-help-a-shy-child-join-in.html): Some kids watch for a while before they join in. Why feeling safe makes it easier to step out, and a playful way to warm up together.
+- [Rainy day activities for bored kids](https://theconnectedchildfieldnotes.com/moments/rainy-day-activities-for-bored-kids.html): Stuck inside on a rainy day? Two screen-free ideas for the next hour, and why a little boredom helps imagination grow.
+- [Screen-free car ride games for kids](https://theconnectedchildfieldnotes.com/moments/screen-free-car-ride-games-for-kids.html): All you need is a window and a good first sentence. Two story and word games for long drives, and why stories help children think.
+- [When siblings keep fighting: how kids learn to repair](https://theconnectedchildfieldnotes.com/moments/siblings-fighting-what-to-do.html): Conflict is part of living together. What matters is how we come back from it. What research says about repair, and a family activity to try.
+- [Things to do on a walk with kids](https://theconnectedchildfieldnotes.com/moments/things-to-do-on-a-walk-with-kids.html): Shrink the world down to one square meter. Two nature activities for an ordinary walk, and why nature helps children's attention recharge.
+- [Things to do with kids on a free afternoon](https://theconnectedchildfieldnotes.com/moments/things-to-do-with-kids-on-a-weekend-afternoon.html): Pick something a little too big for one person and give everyone a part. Two family projects, and why children thrive when they contribute.
+- [What to do when your child has a meltdown](https://theconnectedchildfieldnotes.com/moments/what-to-do-when-your-child-has-a-meltdown.html): When a feeling gets too big, children need our calm before they can find their own. What helps, and a body check-in to try afterward.
+- [When your child says “I can’t do it”](https://theconnectedchildfieldnotes.com/moments/when-your-child-says-i-cant-do-it.html): Turn “I can’t” into “I can’t yet.” How confidence actually grows in children, and a family skill board to try.
+
+## Sources
+- [Sources, resources, and inspiration](https://theconnectedchildfieldnotes.com/sources.html): every study and reference behind the site, grouped by world.

@@ -1,0 +1,29 @@
+/* One page per everyday moment (moments/*.html) */
+.mp{max-width:880px;padding-top:28px;padding-bottom:72px}
+.mp-crumb{font-family:var(--hand);font-size:20px;color:var(--orange);text-decoration:none}
+.mp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 10px}
+.mp-chips .chip{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;background:color-mix(in srgb,var(--c) 22%,#fffdf6);border-radius:999px;padding:3px 10px}
+.mp h1{font-size:clamp(34px,5vw,52px);margin:0 0 12px}
+.mp-line{font-family:var(--hand);font-size:24px;color:var(--forest);margin:0 0 14px}
+.mp-quick{font-size:18px;color:var(--ink-soft);background:#fffdf6;border:1.5px solid var(--line);border-radius:14px;padding:14px 18px;margin:0}
+.mp-quick b{color:var(--ink)}
+.mp-sec{margin-top:44px}
+.mp-sec h2{font-size:30px;margin:0 0 16px}
+.mp-act{display:grid;grid-template-columns:220px 1fr;gap:26px;align-items:start;background:color-mix(in srgb,var(--c) 12%,#fffdf6);border:1.5px solid color-mix(in srgb,var(--c) 40%,#fffdf6);border-radius:18px 22px 16px 20px;padding:22px 24px;margin-bottom:18px}
+.mp-act img{width:100%;max-height:220px;object-fit:contain}
+.mp-act h3{font-family:var(--hand);font-weight:700;font-size:32px;line-height:1.05;margin:0 0 6px}
+.mp-act p{margin:0 0 10px;font-size:17px;color:var(--ink-soft)}
+.mp-act .mp-tag{font-weight:600;color:var(--ink)}
+.mp-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 12px}
+.mp-facts div{background:#fffdf6;border-radius:12px;padding:10px 12px;font-size:15px}
+.mp-facts span{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.mp-go{font-weight:700;color:var(--forest)}
+.mp-why{border-left:5px solid var(--c);padding-left:22px}
+.mp-why h3{font-size:22px;margin:0 0 8px}
+.mp-why p{font-size:18px;color:var(--ink-soft);margin:0 0 12px}
+.mp-more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.mp-more a{color:var(--ink);font-weight:600}
+.mp-join{margin-top:24px;font-size:17px;color:var(--ink-soft)}
+@media (max-width:700px){.mp-act{grid-template-columns:1fr}.mp-act img{max-height:180px}.mp-facts,.mp-more ul{grid-template-columns:1fr}}
+.mp-tip{background:color-mix(in srgb,var(--c) 10%,#fffdf6);border-radius:0 10px 10px 0;padding:10px 14px;color:var(--ink)!important}
+.mp-tip b{display:block;font-family:var(--hand);font-size:19px;color:var(--orange)}
