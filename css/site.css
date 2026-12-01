@@ -236,3 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* keep the opening and the thinking on the same left edge as the moment cards */
 .hero,.thinking{max-width:1180px}
 .hero > *,.thinking > *{max-width:780px}
+/* logo */
+.mark{display:block;line-height:0}
+.mark img{display:block;width:84px;height:84px}
+@media (max-width:620px){.mark img{width:64px;height:64px}}
