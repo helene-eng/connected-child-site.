@@ -28,7 +28,7 @@ function ccSubscribe(world, email, firstName, extraFields) {
 
 function ccMessage(el, result) {
   el.textContent = result === 'ok'
-    ? 'Almost there! Check your inbox and confirm your email. Your kit will follow right away.'
+    ? 'Almost there! Check your inbox (and your spam folder) and confirm your email. Your pack will follow right away.'
     : result === 'preview'
       ? 'Preview only: sign-up is not connected yet.'
       : 'Something went wrong. Please try again in a moment.';
