@@ -240,3 +240,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .mark{display:block;line-height:0}
 .mark img{display:block;width:84px;height:84px}
 @media (max-width:620px){.mark img{width:64px;height:64px}}
+/* home: moments as buttons */
+.moment-btns{display:flex;flex-wrap:wrap;gap:10px;padding:22px 0 6px;max-width:1000px}
+.moment-btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;font-size:17px;color:var(--ink);text-decoration:none;background:#fffdf6;border:1.5px solid var(--line);border-radius:999px;padding:11px 18px;transition:transform .15s,background .15s,border-color .15s}
+.moment-btn:hover,.moment-btn:focus-visible{transform:translateY(-2px);border-color:var(--c);background:color-mix(in srgb,var(--c) 16%,#fffdf6)}
+.mb-dot{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.today-all{font-weight:600;color:var(--forest)}
+@media (max-width:620px){.moment-btns{gap:8px}.moment-btn{font-size:14.5px;padding:8px 12px;gap:7px}.mb-dot{width:8px;height:8px}}
