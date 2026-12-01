@@ -4,7 +4,7 @@
    Paste each form's ID below (Kit → Grow → Landing Pages & Forms → open form → the number in the URL).
    While an ID is empty, the form shows a preview message and sends nothing. */
 const KIT_FORMS = {
-  inner: '',
+  inner: '10270087',
   living: '',
   moving: '',
   imagined: '',
