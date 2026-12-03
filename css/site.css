@@ -255,3 +255,4 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* every .wrap section keeps its side margins, even when a section sets its own padding */
 .wrap.wrap{padding-left:24px;padding-right:24px}
 @media (max-width:620px){.wrap.wrap{padding-left:20px;padding-right:20px}}
+.sigs.one{grid-template-columns:1fr}
