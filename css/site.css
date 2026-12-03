@@ -387,3 +387,16 @@ footer.site-foot{margin-top:0}
 .obtn:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
 @media (max-width:560px){.open-btns{flex-direction:column}.obtn{text-align:center}}
 .hero-open .open-line{text-wrap:pretty;width:100%}.hero.hero-open{padding-bottom:30px}
+
+/* ---------- hero v4: clear hierarchy ---------- */
+.hero.hero-open{gap:0;padding-top:44px;padding-bottom:36px}
+.hero-open .open-title{font-family:var(--display);font-weight:600;font-size:clamp(40px,5.6vw,66px);line-height:1.05;color:var(--ink);letter-spacing:-.01em;margin:0 0 18px}
+.hero-open .open-line{font-family:var(--body);font-weight:500;font-size:clamp(20px,2.1vw,25px);line-height:1.5;color:var(--ink-soft);max-width:46ch;margin:0 0 14px;text-wrap:pretty}
+.hero-open .open-tag{font-family:var(--hand);font-weight:400;font-size:clamp(21px,2.1vw,25px);color:var(--orange);margin:0 0 26px}
+.open-btns{gap:14px;margin:0}
+.obtn{border-radius:14px;padding:16px 26px;font-size:clamp(17px,1.5vw,18px)}
+.obtn-orange{background:var(--orange)}
+.obtn-orange:hover{background:#B5561F;transform:translateY(-2px)}
+.obtn-green{background:var(--forest)}
+.obtn-green:hover{background:#334E2F;transform:translateY(-2px)}
+.hero-open .open-line{max-width:60ch}
