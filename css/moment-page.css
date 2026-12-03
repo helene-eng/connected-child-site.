@@ -27,3 +27,6 @@
 @media (max-width:700px){.mp-act{grid-template-columns:1fr}.mp-act img{max-height:180px}.mp-facts,.mp-more ul{grid-template-columns:1fr}}
 .mp-tip{background:color-mix(in srgb,var(--c) 10%,#fffdf6);border-radius:0 10px 10px 0;padding:10px 14px;color:var(--ink)!important}
 .mp-tip b{display:block;font-family:var(--hand);font-size:19px;color:var(--orange)}
+.mp-facts{grid-template-columns:auto 1fr 1fr}
+.mp-facts .age-fact{white-space:nowrap;background:color-mix(in srgb,var(--c) 16%,#fff)}
+@media (max-width:700px){.mp-facts{grid-template-columns:1fr}}

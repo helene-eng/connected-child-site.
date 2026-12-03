@@ -11,6 +11,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Kalam:wght@400;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <style>
+.m-filter{display:grid;gap:10px;background:#fffdf6;border:1.5px solid var(--line);border-radius:18px;padding:16px 20px;margin:6px 0 26px}
+.f-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.f-k{font-family:var(--hand);font-weight:700;font-size:19px;color:var(--orange);width:70px}
+.f-group button,.f-surprise{font:inherit;font-size:15px;font-weight:600;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:5px 14px;cursor:pointer}
+.f-group button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--paper)}
+.f-actions{display:flex;gap:14px;align-items:center;border-top:1.5px dashed var(--line);padding-top:10px;margin-top:2px}
+.f-surprise{background:#D9531E;border-color:#D9531E;color:#fff;box-shadow:0 3px 0 #9E3A12}
+.f-surprise:hover{background:#E05A1F}
+.f-count{font-size:15px;color:var(--ink-soft)}
+.moment[hidden]{display:none}
+.m-age{margin:-4px 0 0;font-size:14px;font-weight:700;color:var(--ink-soft);letter-spacing:.02em}
+@media (max-width:620px){.f-k{width:100%}}
+
 .m-hero{padding:36px 0 12px;max-width:760px}
 .m-hero h1{font-size:clamp(36px,5vw,56px);margin:6px 0 14px}
 .m-hero p{margin:0 0 12px;font-size:19px;color:var(--ink-soft)}
@@ -43,11 +56,10 @@
 <header class="wrap top">
   <a class="mark" href="index.html"><img src="img/logo.webp" width="84" height="84" alt="The Connected Child Field Notes"></a>
   <nav aria-label="Main">
-    <a href="moments.html">Start with your moment</a>
+    <a href="moments.html" aria-current="page">Start with your moment</a>
     <a href="index.html#worlds">The six worlds</a>
-    <a href="index.html#why">Why we made this</a>
-    <a href="sources.html">Sources</a>
-    <a href="https://www.instagram.com/connectedchildfieldnotes/" target="_blank" rel="noopener">Instagram</a>
+    <a href="paper.html">The white paper</a>
+    <a href="index.html#why">About</a>
     <a class="pill" href="index.html#signup">Join the Collective</a>
   </nav>
 </header>
@@ -56,104 +68,124 @@
   <section class="m-hero">
     <a class="w-crumb" href="index.html#worlds" style="font-family:var(--hand);font-size:20px;color:var(--orange);text-decoration:none">← The six worlds</a>
     <h1>Start with your moment</h1>
-    <p>Let’s be honest: some days, you don’t need a big idea about childhood. You just need something fun to do with your kids in the next hour.</p>
+    <p>Some days, you don’t need a big idea about childhood. You just need something fun to do with your kids in the next hour.</p>
     <p>Pick the moment you’re in, and you’ll find something to try and the research behind it. Each idea belongs to one of the six worlds, so you’ll get to know them along the way.</p>
   </section>
+  <section class="m-filter" aria-label="Filter the moments">
+    <div class="f-group" data-f="age"><span class="f-k">Age</span><button type="button" data-v="all" aria-pressed="true">All</button><button type="button" data-v="2-4" aria-pressed="false">2 to 4</button><button type="button" data-v="5-7" aria-pressed="false">5 to 7</button><button type="button" data-v="8-12" aria-pressed="false">8 and up</button></div>
+    <div class="f-group" data-f="place"><span class="f-k">Where</span><button type="button" data-v="all" aria-pressed="true">Anywhere</button><button type="button" data-v="in" aria-pressed="false">Indoors</button><button type="button" data-v="out" aria-pressed="false">Outdoors</button><button type="button" data-v="go" aria-pressed="false">On the go</button></div>
+    <div class="f-group" data-f="time"><span class="f-k">Time</span><button type="button" data-v="all" aria-pressed="true">Any</button><button type="button" data-v="quick" aria-pressed="false">About 10 minutes</button><button type="button" data-v="long" aria-pressed="false">An hour or more</button></div>
+    <div class="f-actions"><button type="button" class="f-surprise">Surprise me</button><span class="f-count" aria-live="polite"></span></div>
+  </section>
   <section class="moments" aria-label="Everyday moments">
-      <article class="moment">
+      <article class="moment" data-min="2" data-max="8" data-place="in out" data-time="quick">
         <div class="chips"><span class="chip" style="--c:var(--social)">Social World</span><span class="chip" style="--c:var(--moving)">Moving World</span></div>
         <h3><a href="moments/fun-things-to-do-with-kids-at-home.html">We just want to have fun together</a></h3>
+        <p class="m-age">Ages 2 to 8</p>
         <p>No lesson, no goal. Just a good reason to laugh at the same thing at the same time.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="social-world.html#act-beat" style="--c:var(--social)"><span class="m-play" aria-hidden="true">▸</span>Find the same beat</a><a class="m-try" href="moving-world.html#act-walks" style="--c:var(--moving)"><span class="m-play" aria-hidden="true">▸</span>The silly walk challenge</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="social-world.html#f4" style="--c:var(--social)">Playing together teaches us how to live together <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="4" data-max="10" data-place="in" data-time="long">
         <div class="chips"><span class="chip" style="--c:var(--imagined)">Imagined World</span><span class="chip" style="--c:var(--moving)">Moving World</span></div>
         <h3><a href="moments/fun-ways-to-surprise-your-kids.html">I want to surprise them</a></h3>
+        <p class="m-age">Ages 4 to 10</p>
         <p>Leave a little mystery somewhere in the house, and watch their faces when they find it.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="imagined-world.html#act-clue" style="--c:var(--imagined)"><span class="m-play" aria-hidden="true">▸</span>Start with a mysterious clue</a><a class="m-try" href="moving-world.html#act-quest" style="--c:var(--moving)"><span class="m-play" aria-hidden="true">▸</span>The quest</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="imagined-world.html#f2" style="--c:var(--imagined)">Stories help children explore what is possible <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="2" data-max="10" data-place="in out" data-time="quick long">
         <div class="chips"><span class="chip" style="--c:var(--imagined)">Imagined World</span><span class="chip" style="--c:var(--living)">Living World</span></div>
         <h3><a href="moments/rainy-day-activities-for-bored-kids.html">It’s raining and they’re bored</a></h3>
+        <p class="m-age">Ages 2 to 10</p>
         <p>Boredom is often where the best ideas start. Give it a little nudge.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="imagined-world.html#act-objects" style="--c:var(--imagined)"><span class="m-play" aria-hidden="true">▸</span>Give ordinary things secret lives</a><a class="m-try" href="living-world.html#act-weather" style="--c:var(--living)"><span class="m-play" aria-hidden="true">▸</span>Catch the weather</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="imagined-world.html#f3" style="--c:var(--imagined)">Free time is where imagination grows <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="4" data-max="10" data-place="in out go" data-time="quick">
         <div class="chips"><span class="chip" style="--c:var(--social)">Social World</span><span class="chip" style="--c:var(--inner)">Inner World</span></div>
         <h3><a href="moments/what-to-do-when-your-child-has-a-meltdown.html">A big meltdown</a></h3>
+        <p class="m-age">Ages 4 to 10</p>
         <p>When a feeling gets too big, they need our calm before they can find their own.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="inner-world.html#act-weather" style="--c:var(--inner)"><span class="m-play" aria-hidden="true">▸</span>The belly and body weather report</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="social-world.html#f3" style="--c:var(--social)">Children learn to calm down with us first <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="3" data-max="12" data-place="in" data-time="quick long">
         <div class="chips"><span class="chip" style="--c:var(--inner)">Inner World</span></div>
         <h3><a href="moments/child-wont-try-new-foods.html">They won’t try new foods</a></h3>
-        <p>Forget the clean plate. Make tasting a game of noticing, not a test.</p>
+        <p class="m-age">Ages 3 to 12</p>
+        <p>Forget the clean plate. Make tasting a game of noticing.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="inner-world.html#act-senses" style="--c:var(--inner)"><span class="m-play" aria-hidden="true">▸</span>Taste with your senses</a><a class="m-try" href="inner-world.html#act-flavor" style="--c:var(--inner)"><span class="m-play" aria-hidden="true">▸</span>Invent a family flavor</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="inner-world.html#f6" style="--c:var(--inner)">What children eat shapes the world inside them <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="5" data-max="12" data-place="in" data-time="long">
         <div class="chips"><span class="chip" style="--c:var(--social)">Social World</span></div>
         <h3><a href="moments/siblings-fighting-what-to-do.html">The kids keep fighting</a></h3>
+        <p class="m-age">Ages 5 to 12</p>
         <p>Conflict is part of living together. What matters is how we come back from it.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="social-world.html#act-team" style="--c:var(--social)"><span class="m-play" aria-hidden="true">▸</span>Create a family dream team</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="social-world.html#f7" style="--c:var(--social)">Relationships can be repaired after conflict <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="4" data-max="12" data-place="go" data-time="quick">
         <div class="chips"><span class="chip" style="--c:var(--imagined)">Imagined World</span></div>
         <h3><a href="moments/screen-free-car-ride-games-for-kids.html">A long car ride, no screens</a></h3>
+        <p class="m-age">Ages 4 to 12</p>
         <p>All you need is a window and a good first sentence.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="imagined-world.html#act-story" style="--c:var(--imagined)"><span class="m-play" aria-hidden="true">▸</span>Continue the story</a><a class="m-try" href="imagined-world.html#act-words" style="--c:var(--imagined)"><span class="m-play" aria-hidden="true">▸</span>Play with words</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="imagined-world.html#f2" style="--c:var(--imagined)">Stories help children explore what is possible <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="2" data-max="8" data-place="in out" data-time="quick">
         <div class="chips"><span class="chip" style="--c:var(--social)">Social World</span></div>
         <h3><a href="moments/how-to-help-a-shy-child-join-in.html">My child is shy</a></h3>
+        <p class="m-age">Ages 2 to 8</p>
         <p>Some kids watch for a while before they join in. A safe base makes it easier to step out.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="social-world.html#act-beat" style="--c:var(--social)"><span class="m-play" aria-hidden="true">▸</span>Find the same beat</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="social-world.html#f2" style="--c:var(--social)">Feeling safe gives us the courage to explore <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="2" data-max="10" data-place="in" data-time="quick">
         <div class="chips"><span class="chip" style="--c:var(--moving)">Moving World</span></div>
         <h3><a href="moments/fun-ways-to-get-kids-moving-indoors.html">They’ve been sitting all day</a></h3>
+        <p class="m-age">Ages 2 to 10</p>
         <p>Bodies want to move, and a little silliness gets them going.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="moving-world.html#act-walks" style="--c:var(--moving)"><span class="m-play" aria-hidden="true">▸</span>The silly walk challenge</a><a class="m-try" href="moving-world.html#act-quest" style="--c:var(--moving)"><span class="m-play" aria-hidden="true">▸</span>The quest</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="moving-world.html#f2" style="--c:var(--moving)">The body is part of the learning <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="3" data-max="10" data-place="out" data-time="long">
         <div class="chips"><span class="chip" style="--c:var(--living)">Living World</span></div>
         <h3><a href="moments/things-to-do-on-a-walk-with-kids.html">A walk with nothing to do</a></h3>
+        <p class="m-age">Ages 3 to 10</p>
         <p>Shrink the world down to one square meter and see what lives there.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="living-world.html#act-tiny" style="--c:var(--living)"><span class="m-play" aria-hidden="true">▸</span>Explore a tiny world</a><a class="m-try" href="living-world.html#act-museum" style="--c:var(--living)"><span class="m-play" aria-hidden="true">▸</span>Create a museum of ordinary wonders</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="living-world.html#f1" style="--c:var(--living)">Nature lets the mind wander and recharge <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="4" data-max="10" data-place="in" data-time="long">
         <div class="chips"><span class="chip" style="--c:var(--moving)">Moving World</span></div>
         <h3><a href="moments/when-your-child-says-i-cant-do-it.html">“I can’t do it”</a></h3>
+        <p class="m-age">Ages 4 to 10</p>
         <p>Turn “I can’t” into “I can’t yet,” and practice it together.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="moving-world.html#act-skills" style="--c:var(--moving)"><span class="m-play" aria-hidden="true">▸</span>Our family skill board</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="moving-world.html#f5" style="--c:var(--moving)">Confidence grows with every “I can!” <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="3" data-max="12" data-place="in out" data-time="long">
         <div class="chips"><span class="chip" style="--c:var(--social)">Social World</span><span class="chip" style="--c:var(--moving)">Moving World</span></div>
         <h3><a href="moments/things-to-do-with-kids-on-a-weekend-afternoon.html">A free weekend afternoon</a></h3>
+        <p class="m-age">Ages 3 to 12</p>
         <p>Pick something a little too big for one person, and give everyone a part.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="social-world.html#act-everyone" style="--c:var(--social)"><span class="m-play" aria-hidden="true">▸</span>Make something that needs everyone</a><a class="m-try" href="moving-world.html#act-delivery" style="--c:var(--moving)"><span class="m-play" aria-hidden="true">▸</span>The explorer delivery mission</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="social-world.html#f8" style="--c:var(--social)">We thrive when we contribute <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="4" data-max="12" data-place="in" data-time="long">
         <div class="chips"><span class="chip" style="--c:var(--social)">Social World</span><span class="chip" style="--c:var(--imagined)">Imagined World</span></div>
         <h3><a href="moments/activities-for-grandparents-and-grandkids.html">The grandparents are visiting</a></h3>
+        <p class="m-age">Ages 4 to 12</p>
         <p>Grandparents carry the best stories. Give them a reason to tell them.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="social-world.html#act-story" style="--c:var(--social)"><span class="m-play" aria-hidden="true">▸</span>Your family, your story</a><a class="m-try" href="imagined-world.html#act-story" style="--c:var(--imagined)"><span class="m-play" aria-hidden="true">▸</span>Continue the story</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="social-world.html#f5" style="--c:var(--social)">We discover ourselves through others <span aria-hidden="true">→</span></a></div>
       </article>
-      <article class="moment">
+      <article class="moment" data-min="5" data-max="12" data-place="in" data-time="quick">
         <div class="chips"><span class="chip" style="--c:var(--inner)">Inner World</span></div>
         <h3><a href="moments/family-dinner-conversation-with-kids.html">Dinner feels rushed</a></h3>
+        <p class="m-age">Ages 5 to 12</p>
         <p>Slow one meal down a little, and let the food start the conversation.</p>
         <div class="m-do"><span class="m-k">Try this</span><a class="m-try" href="inner-world.html#act-spice" style="--c:var(--inner)"><span class="m-play" aria-hidden="true">▸</span>Travel through a spice</a></div>
         <div class="m-why"><span class="m-k">Why it works</span><a href="inner-world.html#f3" style="--c:var(--inner)">Conversation helps build the brain <span aria-hidden="true">→</span></a></div>
@@ -162,11 +194,74 @@
   <p class="m-foot">Living a moment that isn’t here? Tell me on <a href="https://www.instagram.com/connectedchildfieldnotes/" target="_blank" rel="noopener">Instagram</a>, and I’ll add it.</p>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>The Connected Child Field Notes · <a href="https://www.instagram.com/connectedchildfieldnotes/" target="_blank" rel="noopener">@connectedchildfieldnotes</a></span>
-    <span><a href="sources.html">Sources, resources, and inspiration</a> · © 2026 All rights reserved</span>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="img/logo.webp" width="64" height="64" alt="">
+      <p class="hand">A field journal about science, wonder, and everyday adventures that shape childhood.</p>
+      <p><a href="https://www.instagram.com/connectedchildfieldnotes/" target="_blank" rel="noopener">Instagram · @connectedchildfieldnotes</a></p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="moments.html">Start with your moment</a></li>
+          <li><a href="inner-world.html">The Inner World</a></li>
+          <li><a href="living-world.html">The Living World</a></li>
+          <li><a href="moving-world.html">The Moving World</a></li>
+          <li><a href="imagined-world.html">The Imagined World</a></li>
+          <li><a href="paper.html">The Wondering World</a></li>
+          <li><a href="social-world.html">The Social World</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Read</h4>
+      <ul>
+        <li><a href="paper.html">The white paper</a></li>
+        <li><a href="the-connected-child-white-paper.pdf" download>Download the PDF</a></li>
+        <li><a href="sources.html">Sources and resources</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>About</h4>
+      <ul>
+        <li><a href="index.html#why">Why I made this</a></li>
+        <li><a href="index.html#signup">Join the Collective</a></li>
+        <li><a href="contact.html">Contact and contributions</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
   </div>
+  <div class="wrap foot-base">© 2026 The Connected Child Field Notes. All rights reserved.</div>
 </footer>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.moments .moment'));
+  var state={age:'all',place:'all',time:'all'};
+  var count=document.querySelector('.f-count');
+  function fits(c){
+    if(state.age!=='all'){var r=state.age.split('-'),lo=+r[0],hi=+r[1];if(+c.dataset.max<lo||+c.dataset.min>hi)return false;}
+    if(state.place!=='all'&&c.dataset.place.split(' ').indexOf(state.place)<0)return false;
+    if(state.time!=='all'&&c.dataset.time.split(' ').indexOf(state.time)<0)return false;
+    return true;
+  }
+  function apply(){
+    var n=0;cards.forEach(function(c){var ok=fits(c);c.hidden=!ok;if(ok)n++;});
+    count.textContent=n===cards.length?'':(n+(n===1?' moment fits':' moments fit'));
+  }
+  document.querySelectorAll('.f-group').forEach(function(g){
+    g.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      state[g.dataset.f]=b.dataset.v;apply();
+    });
+  });
+  document.querySelector('.f-surprise').addEventListener('click',function(){
+    var pool=cards.filter(function(c){return !c.hidden;});if(!pool.length)pool=cards;
+    var c=pool[Math.floor(Math.random()*pool.length)];
+    var tries=c.querySelectorAll('.m-try');var t=tries[Math.floor(Math.random()*tries.length)];
+    if(t)window.location.href=t.getAttribute('href');
+  });
+})();
+</script>
 </body>
 </html>

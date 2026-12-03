@@ -30,3 +30,7 @@ Every research claim on the site links to its source on the Sources page. Where 
 
 ## Sources
 - [Sources, resources, and inspiration](https://theconnectedchildfieldnotes.com/sources.html): every study and reference behind the site, grouped by world.
+
+## White paper
+
+- [The Connected Child: Children Grow Through What They Connect With](https://theconnectedchildfieldnotes.com/paper.html): the research synthesis behind the six worlds, with 86 references. PDF: https://theconnectedchildfieldnotes.com/the-connected-child-white-paper.pdf

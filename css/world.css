@@ -254,3 +254,4 @@ a.link:hover{border-color:var(--c);transform:translateY(-2px)}
 .links .link img{width:56px;height:56px;object-fit:contain}
 .rs-lead{margin:0 0 4px;max-width:62ch;color:var(--ink)}
 .finding,.lesson{scroll-margin-top:96px}
+.facts .age-fact{background:#fff;border:1.5px solid color-mix(in srgb,var(--acc) 45%,transparent)}
