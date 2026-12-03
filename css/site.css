@@ -369,3 +369,21 @@ footer.site-foot{margin-top:0}
 .dots{top:auto;bottom:22px;right:22px}
 @media (max-width:640px){.path-icon{width:64px}.hero-welcome .path b{padding-right:70px}}
 .collage{height:500px}.collage .c-trail{width:58%;right:0}
+
+/* ---------- hero v3: one big friendly line + two simple buttons ---------- */
+.hero.hero-open{max-width:1180px;padding-top:36px;gap:18px}
+.hero.hero-open > *{max-width:none}
+.hero-open .open-line{font-family:var(--display);font-weight:500;font-size:clamp(30px,3.7vw,46px);line-height:1.22;color:var(--ink);max-width:none;letter-spacing:-.005em}
+.hl-pink,.hl-blue{white-space:nowrap;padding:0 .12em;border-radius:.3em}
+.hl-pink{color:#C9434C;background:linear-gradient(transparent 62%,rgba(224,98,106,.22) 62%)}
+.hl-blue{color:#2F6FC4;background:linear-gradient(transparent 62%,rgba(78,143,224,.22) 62%)}
+.hero-open .open-tag{font-family:var(--hand);font-weight:700;font-size:clamp(22px,2.3vw,28px);color:var(--orange);margin:0}
+.open-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.obtn{display:inline-block;font-family:var(--display);font-weight:600;font-size:clamp(17px,1.6vw,19px);color:#fff;text-decoration:none;border-radius:16px;padding:15px 26px;transition:transform .15s,background .15s}
+.obtn-pink{background:#E0626A}
+.obtn-pink:hover{background:#D24F58;transform:translateY(-2px) rotate(-1deg)}
+.obtn-blue{background:#4E8FE0}
+.obtn-blue:hover{background:#3C7DD0;transform:translateY(-2px) rotate(1deg)}
+.obtn:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+@media (max-width:560px){.open-btns{flex-direction:column}.obtn{text-align:center}}
+.hero-open .open-line{text-wrap:pretty;width:100%}.hero.hero-open{padding-bottom:30px}
