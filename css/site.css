@@ -325,3 +325,47 @@ footer.site-foot a:hover{color:var(--orange);text-decoration:underline}
 .collage .c-kitchen{width:56%;right:-2%;top:auto;bottom:40px}
 .collage .c-family{left:4%;bottom:0}
 footer.site-foot{margin-top:0}
+
+/* ---------- hero v2: welcome + two playful paths ---------- */
+.hero.hero-welcome{max-width:980px;gap:14px}
+.hero.hero-welcome > *{max-width:none}
+.hero-welcome h1{max-width:16ch}
+.hero-welcome .welcome{font-size:clamp(19px,2vw,22px);color:var(--ink);max-width:56ch;margin:0}
+.hero-welcome .welcome-q{font-family:var(--hand);font-size:clamp(21px,2.2vw,25px);color:var(--orange);margin:6px 0 2px}
+.hero-welcome .paths{grid-template-columns:1fr 1fr;gap:22px;margin-top:4px}
+.hero-welcome .path{overflow:hidden;color:#fff;border:0;border-radius:24px;padding:24px 24px 22px;gap:8px;min-height:250px;align-content:start}
+.hero-welcome .path-do{background:#E0626A;box-shadow:0 7px 0 #A93E46}
+.hero-welcome .path-learn{background:#4E8FE0;box-shadow:0 7px 0 #2F62A6}
+.hero-welcome .path:hover{transform:translateY(-4px) rotate(-.6deg)}
+.hero-welcome .path-learn:hover{transform:translateY(-4px) rotate(.6deg)}
+.hero-welcome .path b{font-size:clamp(22px,2.3vw,27px);max-width:15ch}
+.hero-welcome .path-d{font-size:16.5px;line-height:1.45;max-width:30ch;opacity:.95}
+.hero-welcome .path-go{display:inline-block;justify-self:start;margin-top:8px;background:#fff;border-radius:999px;padding:7px 16px;font-family:var(--display);font-weight:600;font-size:16px}
+.hero-welcome .path-do .path-go{color:#A93E46}
+.hero-welcome .path-learn .path-go{color:#2F62A6}
+.path-icon{position:absolute;right:14px;bottom:12px;width:96px;height:auto;background:#fff;border-radius:50%;padding:8px;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.dots{position:absolute;top:16px;right:18px;display:flex;gap:6px}
+.dots i{width:12px;height:12px;border-radius:50%;display:block}
+.path-do .dots i:nth-child(1){background:#E3A92A}.path-do .dots i:nth-child(2){background:#7FA43F}.path-do .dots i:nth-child(3){background:#4E8FE0}
+.path-learn .dots i:nth-child(1){background:#E3A92A}.path-learn .dots i:nth-child(2){background:#E0626A}.path-learn .dots i:nth-child(3){background:#7FA43F}
+.hero-welcome .path i[aria-hidden]{display:none}
+.hero-paper{font-size:17px;color:var(--ink-soft);margin-top:10px}
+@media (max-width:640px){.hero-welcome .paths{grid-template-columns:1fr}.hero-welcome .path{min-height:0;padding-bottom:28px}.path-icon{width:70px}}
+/* why section: two polaroids + portrait in signature */
+.collage{height:430px}
+.collage .c-lake{position:absolute;width:88%;left:0;top:0;transform:rotate(-3deg);z-index:1}
+.collage .c-trail{position:absolute;width:62%;right:-4%;bottom:0;transform:rotate(4deg);z-index:2}
+.sig img.sig-photo{width:104px;height:129px;object-fit:cover;border-radius:12px;border:3px solid #fff;box-shadow:0 3px 10px rgba(30,51,40,.15)}
+@media (max-width:900px){.collage{height:380px;max-width:340px}}
+.hero-welcome .path .dots i{position:static}
+.hero-welcome .path span.path-go{font-size:16px;opacity:1;line-height:1.2}
+.hero-welcome .path span.path-d{font-size:16.5px;line-height:1.45}
+.hero-welcome .path span.dots{opacity:1}
+.hero.hero-welcome{max-width:1180px}
+.hero-welcome .paths{max-width:920px}
+.path-icon{top:16px;bottom:auto;right:16px;width:84px}
+.hero-welcome .path b{padding-right:92px;max-width:none}
+.hero-welcome .path span.path-d{max-width:none}
+.dots{top:auto;bottom:22px;right:22px}
+@media (max-width:640px){.path-icon{width:64px}.hero-welcome .path b{padding-right:70px}}
+.collage{height:500px}.collage .c-trail{width:58%;right:0}
