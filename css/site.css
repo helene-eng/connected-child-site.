@@ -449,3 +449,10 @@ body{overflow-x:hidden}
 .hero-open .obtn-green:hover{background:#00AD6C}
 .hero-open .obtn-orange{background:#F66060}
 .hero-open .obtn-orange:hover{background:#EC4C4C}
+.open-worlds{display:inline-flex;flex-direction:column;align-items:center;gap:4px;margin-top:26px;text-decoration:none;align-self:flex-start}
+.open-worlds img{height:78px;width:auto;display:block}
+.open-worlds span{font-family:var(--hand);font-weight:700;font-size:18px;color:var(--ink-soft)}
+.open-worlds:hover span{color:var(--orange)}
+@media (max-width:560px){.open-worlds img{height:auto;width:100%}.open-worlds{align-self:stretch}}
+.open-worlds{margin-top:30px;gap:6px}
+.open-worlds img{height:72px}
