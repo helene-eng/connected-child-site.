@@ -14,6 +14,7 @@ def header(p, page):
     <a href="{p}moments.html"{cur('moments.html')}>Start with your moment</a>
     <a href="{home}#worlds">The six worlds</a>
     <a href="{p}paper.html"{cur('paper.html')}>The white paper</a>
+    <a href="{p}sources.html"{cur('sources.html')}>Sources</a>
     <a href="{home}#why">About</a>
     <a class="pill" href="{home}#signup">Join the Collective</a>
   </nav>
