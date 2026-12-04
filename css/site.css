@@ -456,3 +456,8 @@ body{overflow-x:hidden}
 @media (max-width:560px){.open-worlds img{height:auto;width:100%}.open-worlds{align-self:stretch}}
 .open-worlds{margin-top:30px;gap:6px}
 .open-worlds img{height:72px}
+.open-cta{display:inline-flex;flex-direction:column;align-items:center;align-self:flex-start}
+.open-cta .open-worlds{align-self:center}
+.hero-open .obtn-green{background:#6C7E1E}
+.hero-open .obtn-green:hover{background:#5C6D16}
+@media (max-width:560px){.open-cta{align-self:stretch}.open-cta .open-btns{width:100%}}
