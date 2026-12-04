@@ -255,3 +255,6 @@ a.link:hover{border-color:var(--c);transform:translateY(-2px)}
 .rs-lead{margin:0 0 4px;max-width:62ch;color:var(--ink)}
 .finding,.lesson{scroll-margin-top:96px}
 .facts .age-fact{background:#fff;border:1.5px solid color-mix(in srgb,var(--acc) 45%,transparent)}
+.pull{font-size:clamp(19px,1.8vw,22px);line-height:1.4}
+.hand-note{font-size:20px}
+.side img[src*="inner-steady"]{max-height:250px;width:auto;margin:0 auto}
