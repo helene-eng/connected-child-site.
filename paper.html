@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Kalam:wght@400;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261207e">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "name": "The Connected Child: Children Grow Through What They Connect With", "url": "https://theconnectedchildfieldnotes.com/paper.html", "datePublished": "2026-12", "inLanguage": "en", "author": {"@type": "Organization", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://theconnectedchildfieldnotes.com/the-connected-child-white-paper.pdf", "encodingFormat": "application/pdf"}}</script>
+<link rel="stylesheet" href="css/site.css?v=20261207f">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "name": "The Connected Child: Children Grow Through What They Connect With", "url": "https://theconnectedchildfieldnotes.com/paper.html", "datePublished": "2026-12", "inLanguage": "en", "author": {"@type": "Person", "name": "Hélène Caillate", "url": "https://theconnectedchildfieldnotes.com/#why", "sameAs": ["https://www.linkedin.com/in/helene-caillate-7b42a114/", "https://www.instagram.com/connectedchildfieldnotes/"]}, "encoding": {"@type": "MediaObject", "contentUrl": "https://theconnectedchildfieldnotes.com/the-connected-child-white-paper.pdf", "encodingFormat": "application/pdf"}}</script>
 <style>
 .p-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:30px 0 40px}
 .p-hero h1{font-size:clamp(38px,5.4vw,62px)}
@@ -83,13 +83,14 @@
 
 <header class="wrap top">
   <a class="mark" href="index.html"><img src="img/logo.webp" width="84" height="84" alt="The Connected Child Field Notes"></a>
-  <nav aria-label="Main">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" onclick="var n=document.getElementById('main-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
+  <nav aria-label="Main" id="main-nav">
     <a href="moments.html">Start with your moment</a>
     <a href="index.html#worlds">The six worlds</a>
     <a href="paper.html" aria-current="page">The white paper</a>
     <a href="sources.html">Sources</a>
     <a href="index.html#why">About</a>
-    <a class="pill" href="index.html#signup">Join the Collective</a>
+    <a class="pill" href="index.html#signup">Free activity pack</a>
   </nav>
 </header>
 
@@ -118,11 +119,11 @@
       <p class="p-body">So I built a simple framework to bring it together. I’m not a scientist. The six worlds are my way of connecting what I read into one picture that is easy to use, and I imagined the activities on this site to bring that thinking to life and make it fun. I use the six worlds to think through how to make our family routines and daily lives a little richer. I hope you take what you find helpful and make it your own.</p>
       <div class="p-worlds">
         <a href="inner-world.html" style="--c:var(--inner)"><img src="img/inner.webp" alt=""><span>Inner</span></a>
-        <a href="living-world.html" style="--c:var(--living)"><img src="img/living.webp" alt=""><span>Living</span></a>
-        <a href="moving-world.html" style="--c:var(--moving)"><img src="img/moving.webp" alt=""><span>Moving</span></a>
-        <a href="imagined-world.html" style="--c:var(--imagined)"><img src="img/imagined.webp" alt=""><span>Imagined</span></a>
-        <a href="the-connected-child-white-paper.pdf" target="_blank" rel="noopener" style="--c:var(--wondering)"><img src="img/wondering.webp" alt=""><span>Wondering</span></a>
-        <a href="social-world.html" style="--c:var(--social)"><img src="img/social.webp" alt=""><span>Social</span></a>
+        <a href="living-world.html" style="--c:var(--living)"><img src="img/living.webp" alt="" loading="lazy" decoding="async"><span>Living</span></a>
+        <a href="moving-world.html" style="--c:var(--moving)"><img src="img/moving.webp" alt="" loading="lazy" decoding="async"><span>Moving</span></a>
+        <a href="imagined-world.html" style="--c:var(--imagined)"><img src="img/imagined.webp" alt="" loading="lazy" decoding="async"><span>Imagined</span></a>
+        <a href="the-connected-child-white-paper.pdf" target="_blank" rel="noopener" style="--c:var(--wondering)"><img src="img/wondering.webp" alt="" loading="lazy" decoding="async"><span>Wondering</span></a>
+        <a href="social-world.html" style="--c:var(--social)"><img src="img/social.webp" alt="" loading="lazy" decoding="async"><span>Social</span></a>
       </div>
     </div>
   </div>
@@ -182,7 +183,7 @@
 <footer class="site-foot">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <img src="img/logo.webp" width="64" height="64" alt="">
+      <img src="img/logo.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
       <p class="hand">A field journal about science, wonder, and everyday adventures that shape childhood.</p>
       <p><a href="https://www.instagram.com/connectedchildfieldnotes/" target="_blank" rel="noopener">Instagram · @connectedchildfieldnotes</a></p>
     </div>
@@ -194,7 +195,7 @@
           <li><a href="living-world.html">The Living World</a></li>
           <li><a href="moving-world.html">The Moving World</a></li>
           <li><a href="imagined-world.html">The Imagined World</a></li>
-          <li><a href="paper.html">The Wondering World</a></li>
+          <li><a href="index.html#worlds">The Wondering World</a></li>
           <li><a href="social-world.html">The Social World</a></li>
       </ul>
     </div>
@@ -210,7 +211,7 @@
       <h4>About</h4>
       <ul>
         <li><a href="index.html#why">Why I made this</a></li>
-        <li><a href="index.html#signup">Join the Collective</a></li>
+        <li><a href="index.html#signup">Join the Collective (free activity pack)</a></li>
         <li><a href="contact.html">Contact and contributions</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>

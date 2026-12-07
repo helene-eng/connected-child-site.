@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Living World · The Connected Child Field Notes</title>
+<title>The Living World: why time in nature helps children focus, learn and thrive · The Connected Child Field Notes</title>
 <meta name="description" content="World two of The Connected Child Field Notes: what researchers tell us about nature, attention, learning, and belonging, what it changed at home, and fun activities to try outside.">
 <!--seo-->
 <link rel="canonical" href="https://theconnectedchildfieldnotes.com/living-world.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Connected Child Field Notes">
-<meta property="og:title" content="The Living World · The Connected Child Field Notes">
+<meta property="og:title" content="The Living World: why time in nature helps children focus, learn and thrive">
 <meta property="og:description" content="World two of The Connected Child Field Notes: what researchers tell us about nature, attention, learning, and belonging, what it changed at home, and fun activities to try outside.">
 <meta property="og:url" content="https://theconnectedchildfieldnotes.com/living-world.html">
 <meta property="og:image" content="https://theconnectedchildfieldnotes.com/img/liv-heron.webp">
@@ -18,10 +18,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Kalam:wght@400;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261207e">
-<link rel="stylesheet" href="css/world.css?v=20261206a">
+<link rel="stylesheet" href="css/site.css?v=20261207f">
+<link rel="stylesheet" href="css/world.css?v=20261207b">
 <style>:root{--w:var(--living);--w-soft:#E3ECD5}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Living World", "description": "World two of The Connected Child Field Notes: what researchers tell us about nature, attention, learning, and belonging, what it changed at home, and fun activities to try outside.", "url": "https://theconnectedchildfieldnotes.com/living-world.html", "inLanguage": "en", "author": {"@type": "Organization", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/"}, "publisher": {"@type": "Organization", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/", "logo": "https://theconnectedchildfieldnotes.com/img/logo-512.png", "sameAs": ["https://www.instagram.com/connectedchildfieldnotes/"]}, "isPartOf": {"@type": "WebSite", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/"}, "about": ["child development", "The Living World"], "audience": {"@type": "PeopleAudience", "audienceType": "Parents and caregivers"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-12-01", "dateModified": "2026-12-07", "headline": "The Living World", "description": "World two of The Connected Child Field Notes: what researchers tell us about nature, attention, learning, and belonging, what it changed at home, and fun activities to try outside.", "url": "https://theconnectedchildfieldnotes.com/living-world.html", "inLanguage": "en", "author": {"@type": "Person", "name": "Hélène Caillate", "url": "https://theconnectedchildfieldnotes.com/#why", "sameAs": ["https://www.linkedin.com/in/helene-caillate-7b42a114/", "https://www.instagram.com/connectedchildfieldnotes/"]}, "publisher": {"@type": "Organization", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/", "logo": "https://theconnectedchildfieldnotes.com/img/logo-512.png", "sameAs": ["https://www.linkedin.com/in/helene-caillate-7b42a114/", "https://www.instagram.com/connectedchildfieldnotes/"]}, "isPartOf": {"@type": "WebSite", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/"}, "about": ["child development", "The Living World"], "audience": {"@type": "PeopleAudience", "audienceType": "Parents and caregivers"}}</script>
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -29,13 +29,14 @@
 
 <header class="wrap top">
   <a class="mark" href="index.html"><img src="img/logo.webp" width="84" height="84" alt="The Connected Child Field Notes"></a>
-  <nav aria-label="Main">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" onclick="var n=document.getElementById('main-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
+  <nav aria-label="Main" id="main-nav">
     <a href="moments.html">Start with your moment</a>
     <a href="index.html#worlds">The six worlds</a>
     <a href="paper.html">The white paper</a>
     <a href="sources.html">Sources</a>
     <a href="index.html#why">About</a>
-    <a class="pill" href="index.html#signup">Join the Collective</a>
+    <a class="pill" href="index.html#signup">Free activity pack</a>
   </nav>
 </header>
 
@@ -52,6 +53,7 @@
       </div>
       <p class="w-tag">We are part of it.</p>
       <p class="w-topics">soil · plants · animals · water · weather</p>
+      <p class="w-updated">By Hélène Caillate · Updated December 2026</p>
       <div class="w-question"><h2>Children don’t need us to make nature interesting.</h2><p>Nature is already busy: squirrels racing up the trees, rain gathering in a leaf, rabbits hopping into the bushes.</p></div>
     </div>
     <img class="w-hero-img photo" src="img/liv-heron.webp" width="1400" height="788" alt="Illustration of a child in an orange hat lying on a rock at the edge of a lake, chin in hands, quietly watching a heron standing in the water, with pine trees and hills behind.">
@@ -62,7 +64,7 @@
       <a href="#noticed">What I noticed</a>
       <a href="#research">Researchers tell us</a>
       <a href="#home">What it changed at home</a>
-      <a href="#explore">Fun activities</a>
+      <a class="go-act" href="#explore">Jump to the activities ↓</a>
     </div>
   </nav>
 
@@ -73,7 +75,7 @@
         <h2 class="big">Into the woods</h2>
         <p>I grew up near a forest, and some of my happiest childhood memories began the moment my sister, our neighbors, and I went into the woods.</p><p>We built houses from logs, searched the stream for tadpoles, and gathered chestnuts in the fall. The forest made time fly. It felt like freedom, friendship, and adventure.</p><p>I didn’t know those hours would shape what I love. I only knew the woods felt alive, and that I felt wonderfully alive within them.</p>
       </div>
-      <div class="side" style="display:grid;gap:16px;justify-items:center"><img src="img/liv-daydream.webp" width="550" height="356" alt="Illustration of a child lying in the grass, chin in hands, smiling at a little frog on a rock."><p class="pull">The living world is never exactly the same twice.</p></div>
+      <div class="side" style="display:grid;gap:16px;justify-items:center"><img src="img/liv-daydream.webp" width="550" height="356" alt="Illustration of a child lying in the grass, chin in hands, smiling at a little frog on a rock." loading="lazy" decoding="async"><p class="pull">The living world is never exactly the same twice.</p></div>
     </div>
   </section>
 
@@ -88,7 +90,7 @@
             <h3>Nature lets their attention wander and the mind recharge</h3>
             <div class="finding-body">
               <div><div class="prose"><p>In nature, there’s always something to notice: a bird’s call, a leaf changing color, a trail of ants. Outside, my kids can spend a long time absorbed, tracking a cloud or watching leaves move in the wind. It’s a different kind of focus: curious, effortless, and deeply engaging.</p></div><details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary><p>Very large studies link nature to children’s attention and well-being. In Barcelona, 2,593 schoolchildren at greener schools improved more in memory and attention over a year. In Denmark, children who grew up with more green space, nearly one million of them, had lower rates of mental health problems later in life.</p><p>One leading explanation is “soft fascination”: nature holds attention gently, giving the brain’s effortful focus a chance to rest.</p><details class="src"><summary>Sources</summary><ul><li>Dadvand, P. et al. (2015). Green spaces and cognitive development in primary schoolchildren. <em>PNAS</em>, 112(26), 7937–7942.</li><li>Engemann, K. et al. (2019). Residential green space in childhood is associated with lower risk of psychiatric disorders from adolescence into adulthood. <em>PNAS</em>, 116(11), 5188–5193.</li><li>Kaplan, R. &amp; Kaplan, S. (1989). <em>The Experience of Nature</em>. Cambridge University Press.</li></ul></details></details></div>
-              <div class="side"><img src="img/liv-robin.webp" width="900" height="558" alt="Photo of an American robin perched on a lichen-covered branch with fresh spring leaves."><p class="pull">So we try to build in time to explore, notice, and be curious.</p></div>
+              <div class="side"><img src="img/liv-robin.webp" width="900" height="558" alt="Photo of an American robin perched on a lichen-covered branch with fresh spring leaves." loading="lazy" decoding="async"><p class="pull">So we try to build in time to explore, notice, and be curious.</p></div>
             </div>
           </div>
         </article>
@@ -98,7 +100,7 @@
             <h3>Time in nature supports children’s learning</h3>
             <div class="finding-body">
               <div><div class="prose"><p>Outside, nothing comes with instructions. A stick can become a bridge. Children invent their own rules, test an idea, change their minds, and try again.</p></div><details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary><p>A review of hundreds of studies found strong evidence that time in nature supports children’s learning, through at least eight likely pathways, including attention, stress relief, motivation, physical activity, and cooperation, and its “loose parts” invite the kind of play that helps children develop.</p><details class="src"><summary>Source</summary><ul><li>Kuo, M., Barnes, M. &amp; Jordan, C. (2019). Do experiences with nature promote learning? Converging evidence of a cause-and-effect relationship. <em>Frontiers in Psychology</em>, 10, 305.</li></ul></details></details></div>
-              <div class="side"><img class="photo" src="img/liv-learning.webp" width="800" height="612" alt="Photo of a child building a small shelter out of sticks."><p class="pull">Sometimes, we just need to let them play outside.</p></div>
+              <div class="side"><p class="pull">Sometimes, we just need to let them play outside.</p></div>
             </div>
           </div>
         </article>
@@ -108,7 +110,7 @@
             <h3>Free play outside fosters collaboration</h3>
             <div class="finding-body">
               <div><div class="prose"><p>Indoors, my kids often play side by side. Outside, they play together. A tide pool, rocks, a pile of sticks: nothing comes with instructions, so they have to talk, hand out roles, and build on each other’s ideas.</p></div><details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary><p>A 2024 review of 19 school studies (outdoor lessons, school gardens, greener schoolyards) found that time in nature usually got children moving, sometimes lifted their mood and, on green schoolyards, helped them get along better with classmates.</p><p>A broader review suggests why: natural settings offer a calmer, more cooperative context, and “loose parts” that children have to share and negotiate.</p><details class="src"><summary>Sources</summary><ul><li>Ly, V. &amp; Vella-Brodrick, D. A. (2024). Effects of school-led greenspace interventions on mental, physical and social wellbeing in children and adolescents: A systematic review. <em>Educational Psychology Review</em>, 36, 133.</li><li>Kuo, M., Barnes, M. &amp; Jordan, C. (2019). Do experiences with nature promote learning? Converging evidence of a cause-and-effect relationship. <em>Frontiers in Psychology</em>, 10, 305.</li></ul></details></details></div>
-              <div class="side"><img class="photo" src="img/liv-together.webp" width="740" height="800" alt="Photo of children playing together in a shallow forest stream."><p class="pull">When there’s no right way to play, children have to make one up together.</p></div>
+              <div class="side"><p class="pull">When there’s no right way to play, children have to make one up together.</p></div>
             </div>
           </div>
         </article>
@@ -118,7 +120,7 @@
             <h3>Playing in nature as a child develops a sense of belonging and care</h3>
             <div class="finding-body">
               <div><div class="prose"><p>I began to think about the difference between taking my children outside and helping them feel part of what lives there. Learning the name of a bird, watching a plant change, caring for tiny creatures helped them create a connection with nature.</p></div><details class="research"><summary class="k"><span class="rs-label">Researchers tell us</span><span class="rs-more" aria-hidden="true"></span></summary><p>Across 37 samples and more than 13,000 people, those who feel more connected to nature are consistently more likely to act to protect it. In a U.S. study of 2,000 adults, free play in “wild” nature before age 11 predicted caring for the environment decades later.</p><p>And connection can be grown: a meta-analysis of 29 studies found that nature programs strengthen young people’s sense of connection to nature.</p><details class="src"><summary>Sources</summary><ul><li>Whitburn, J., Linklater, W. &amp; Abrahamse, W. (2020). Meta-analysis of human connection to nature and proenvironmental behavior. <em>Conservation Biology</em>, 34(1), 180–193.</li><li>Wells, N. M. &amp; Lekies, K. S. (2006). Nature and the life course: Pathways from childhood nature experiences to adult environmentalism. <em>Children, Youth and Environments</em>, 16(1), 1–24.</li><li>Choe, E. Y. &amp; Sheffield, D. (2025). Rebuilding human–nature connections in children and adolescents: Insights from a meta-analysis. <em>Environmental Education Research</em>, 31(2), 245–261.</li></ul></details></details></div>
-              <div class="side"><img src="img/liv-butterflies.webp" width="507" height="340" alt="Illustration of a monarch butterfly and a bee among coneflowers and black-eyed Susans."><p class="pull">Children care for what they feel part of.</p></div>
+              <div class="side"><img src="img/liv-butterflies.webp" width="507" height="340" alt="Illustration of a monarch butterfly and a bee among coneflowers and black-eyed Susans." loading="lazy" decoding="async"><p class="pull">Children care for what they feel part of.</p></div>
             </div>
           </div>
         </article>
@@ -134,37 +136,39 @@
         </article>
       </div>
       
+
+      <aside class="evidence-box"><h3>How strong is the evidence?</h3><p>Not every finding on this page is equally solid. Here is how I would rate them.</p><ul><li class="e1"><b>Well established</b>Green space is associated with better attention and mental health in children, and nature connection predicts pro-environmental behavior.</li><li class="e2"><b>Strong and growing</b>Nature supports learning through several pathways.</li><li class="e3"><b>Early</b>Specific benefits of loose-parts play, where studies are still small and varied.</li></ul></aside>
     </div>
   </section>
 
   <section class="w-sec" id="home">
-    <div class="wrap two">
+    <div class="wrap two solo">
       <div class="prose">
         <div class="w-label">What it changed at home</div>
         <h2 class="big">We made more time outdoors, to explore and to feel free</h2>
         <p>We don’t always need to give children something to do. Sometimes, we just need to let them play outside.</p><p>Sticks, stones, leaves, sand, water, and bark are loose parts: materials children can move, combine, dismantle, and reinterpret. Nature doesn’t provide one intended use, so children have to decide together what it will be, which is the best part of it all.</p>
         <p class="pull">Outside, children move, feel, imagine and play together, all at once.</p>
       </div>
-      <img class="photo" src="img/liv-net.webp" width="689" height="700" alt="Photo of a fishing net and a small bucket on the rocks by the water.">
+
     </div>
   </section>
 
   <section class="w-sec explore" id="explore">
     <div class="wrap">
       <div class="ex-head">
-        <img class="garland" src="img/liv-garland.webp" width="698" height="209" alt="" aria-hidden="true">
+        <img class="garland" src="img/liv-garland.webp" width="698" height="209" alt="" aria-hidden="true" loading="lazy" decoding="async">
         <div class="ex-title">
-          <img class="ex-blob" src="img/leaf-blob.webp" width="277" height="213" alt="" aria-hidden="true">
+          <img class="ex-blob" src="img/leaf-blob.webp" width="277" height="213" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <div class="ex-kicker">Fun activities</div>
           <h2>You don’t need a forest. A backyard, a park, or the walk to school is plenty.</h2>
           <p class="ex-sub">Here are some easy ways to get outside together, notice what lives around you, and let the kids lead the way.</p>
         </div>
-        <img class="ex-bug" src="img/ladybug.webp" width="199" height="127" alt="" aria-hidden="true">
+        <img class="ex-bug" src="img/ladybug.webp" width="199" height="127" alt="" aria-hidden="true" loading="lazy" decoding="async">
       </div>
       <nav class="ex-menu" aria-label="Activities on this page" style="--cols:5"><a href="#act-bigworlds" class="m1"><b>1</b>Explore big worlds across time and space</a><a href="#act-tiny" class="m2"><b>2</b>Explore a tiny world</a><a href="#act-weather" class="m3"><b>3</b>Catch the weather</a><a href="#act-museum" class="m4"><b>4</b>Create a museum of ordinary wonders</a><a href="#act-care" class="m1"><b>5</b>Care for something alive</a></nav>
       
       <article class="lesson l1" id="act-bigworlds">
-        <div class="l-art"><img src="img/liv-stars.webp?v=2" width="900" height="364" alt="Illustration of a child with binoculars and a dog on a rock, looking up at Earth, planets, a comet, and a rocket." style="width:100%"><img src="img/liv-mammoth.webp" width="617" height="322" alt="Illustration of a woolly mammoth in the snow." style="width:min(300px,100%)"><img src="img/liv-dino.webp?v=2" width="667" height="387" alt="Illustration of a dinosaur skeleton and an ammonite fossil." style="width:min(320px,100%)"></div>
+        <div class="l-art"><img src="img/liv-stars.webp?v=2" width="900" height="364" alt="Illustration of a child with binoculars and a dog on a rock, looking up at Earth, planets, a comet, and a rocket." style="width:100%" loading="lazy" decoding="async"><img src="img/liv-mammoth.webp" width="617" height="322" alt="Illustration of a woolly mammoth in the snow." style="width:min(300px,100%)" loading="lazy" decoding="async"><img src="img/liv-dino.webp?v=2" width="667" height="387" alt="Illustration of a dinosaur skeleton and an ammonite fossil." style="width:min(320px,100%)" loading="lazy" decoding="async"></div>
         <div class="l-body"><div class="l-num">Activity 1</div>
           <h3>Explore big worlds across time and space</h3>
           <p class="l-tag">From dinosaurs to distant planets, there’s always more to wonder about.</p>
@@ -172,7 +176,7 @@
           <div class="facts"><div class="age-fact"><span>Ages</span>4 to 12</div><div><span>You’ll need</span>A library book, a museum visit, or a clear night</div><div><span>Where</span>A natural history museum, the library, or your backyard after dark</div></div><h4 class="l-h">Three big journeys</h4><ol class="steps4"><li><b>Meet the dinosaurs</b>What did they look like? How big were they? What can fossils tell us? Discover how life on Earth has changed, and what still surprises scientists today.</li><li><b>Follow the mammoths</b>Walk in the footsteps of mammoths and early humans. How did people live in different places and climates? How did they stay warm, find food, and make tools?</li><li><b>Look to the stars</b>Explore the solar system and beyond. What are stars, planets, and galaxies? Could there be life elsewhere?</li><li><b>Ask a big question</b>Then ask another.</li></ol><div class="science"><b>The science bit</b> Fossils are the preserved traces of ancient life, from bones and shells to footprints. They’re how scientists know dinosaurs roamed the Earth for more than 160 million years, until about 66 million years ago.</div><div class="further"><b>Go further</b><span>Visit a natural history museum</span><span>Look for fossils or interesting rocks</span><span>Find a book or documentary about space</span><span>Spot the moon, a planet, or a constellation</span><span>Imagine and draw a creature, a planet, or a future world</span></div></div>
       </article>
       <article class="lesson l2 flip" id="act-tiny">
-        <div class="l-art"><img src="img/liv-magnifier.webp" width="400" height="336" alt="Drawing of a magnifying glass over a leaf with a ladybug on it." style="width:min(330px,100%)"><img src="img/liv-clues.webp" width="234" height="181" alt="Drawing of an acorn and a leaf with holes nibbled in it." style="width:170px"><img src="img/liv-butterfly.webp" width="224" height="223" alt="" aria-hidden="true" style="width:110px"></div>
+        <div class="l-art"><img src="img/liv-magnifier.webp" width="400" height="336" alt="Drawing of a magnifying glass over a leaf with a ladybug on it." style="width:min(330px,100%)" loading="lazy" decoding="async"><img src="img/liv-clues.webp" width="234" height="181" alt="Drawing of an acorn and a leaf with holes nibbled in it." style="width:170px" loading="lazy" decoding="async"><img src="img/liv-butterfly.webp" width="224" height="223" alt="" aria-hidden="true" style="width:110px" loading="lazy" decoding="async"></div>
         <div class="l-body"><div class="l-num">Activity 2</div>
           <h3>Explore a tiny world</h3>
           <p class="l-tag">The smaller the territory, the more closely we look.</p>
@@ -180,7 +184,7 @@
           <div class="facts"><div class="age-fact"><span>Ages</span>3 to 10</div><div><span>You’ll need</span>Curiosity. A container, magnifying glass, string, or notebook may be enough.</div><div><span>Where</span>A backyard, park, trail, or any patch of ground</div></div><h4 class="l-h">Three missions for little naturalists</h4><ol class="steps4"><li><b>Follow something small</b>Choose an ant, beetle, snail, or earthworm and follow it for a few minutes. Where is it going? How does it move? What seems enormous from its point of view?</li><li><b>Visit one square meter</b>Choose a tiny patch of ground and explore it like an undiscovered continent. What grows above? What hides below? Who passes through? What changes after rain?</li><li><b>Go on a signs-of-life hunt</b>Look for an animal without seeing the animal itself. Use the checklist below.</li><li><b>Share what you noticed</b>Begin by noticing, then share what you observe. What surprised you most?</li></ol><h4 class="l-h">Signs-of-life checklist <small>tick them off as you find them!</small></h4><ul class="hunt"><li><label><input type="checkbox"><span>a feather</span></label></li><li><label><input type="checkbox"><span>a footprint</span></label></li><li><label><input type="checkbox"><span>a hole in a leaf</span></label></li><li><label><input type="checkbox"><span>a spiderweb</span></label></li><li><label><input type="checkbox"><span>a chewed acorn</span></label></li><li><label><input type="checkbox"><span>a tunnel</span></label></li><li><label><input type="checkbox"><span>a song from above</span></label></li></ul><p class="hunt-count"></p><div class="science"><b>The science bit</b> Nature holds attention gently, what researchers call “soft fascination,” giving the brain’s effortful focus a chance to rest.</div><div class="further"><b>Go further</b><span>Let the child choose the path at each crossing</span><span>Bring less: follow whatever catches attention</span></div></div>
       </article>
       <article class="lesson l3" id="act-weather">
-        <div class="l-art"><img src="img/liv-kite.webp" width="856" height="266" alt="Illustration of a colorful kite flying in a blue sky with clouds." style="width:100%"><div style="display:flex;gap:22px;align-items:center;justify-content:center;flex-wrap:wrap"><img src="img/liv-sun.webp" width="231" height="240" alt="" aria-hidden="true" style="width:110px"><img src="img/liv-rain.webp" width="253" height="206" alt="Drawing of raindrops falling into a puddle." style="width:140px"><img src="img/liv-wind.webp" width="355" height="289" alt="" aria-hidden="true" style="width:140px"></div></div>
+        <div class="l-art"><img src="img/liv-kite.webp" width="856" height="266" alt="Illustration of a colorful kite flying in a blue sky with clouds." style="width:100%" loading="lazy" decoding="async"><div style="display:flex;gap:22px;align-items:center;justify-content:center;flex-wrap:wrap"><img src="img/liv-sun.webp" width="231" height="240" alt="" aria-hidden="true" style="width:110px" loading="lazy" decoding="async"><img src="img/liv-rain.webp" width="253" height="206" alt="Drawing of raindrops falling into a puddle." style="width:140px" loading="lazy" decoding="async"><img src="img/liv-wind.webp" width="355" height="289" alt="" aria-hidden="true" style="width:140px" loading="lazy" decoding="async"></div></div>
         <div class="l-body"><div class="l-num">Activity 3</div>
           <h3>Catch the weather</h3>
           <p class="l-tag">Improvise with whatever the weather brings that day!</p>
@@ -188,15 +192,15 @@
           <div class="facts"><div class="age-fact"><span>Ages</span>2 to 10</div><div><span>You’ll need</span>Boots, and ribbons, paper streamers, or a pinwheel for windy days</div><div><span>Where</span>Outside, in any weather</div></div><h4 class="l-h">Pick today’s weather</h4><ol class="steps4"><li><b>Take a rain walk</b>Pull on boots and follow the water. Where does it gather? What floats? Which colors become brighter? What smells different?</li><li><b>Catch the wind</b>Bring ribbons, paper streamers, seed parachutes, or a simple pinwheel. Find the windiest place. Watch something invisible become visible.</li><li><b>Collect the sounds of weather</b>Step outside and listen: rain on leaves, roof, and puddles; wind in bare branches; snow beneath boots.</li><li><b>Draw what you heard</b>Can you draw what each sound feels like?</li></ol><div class="science"><b>The science bit</b> Time in nature supports children’s learning, and nature’s “loose parts” and freedom invite the kinds of play that help children develop.</div><div class="further"><b>Go further</b><span>Photograph the same spot once a month and see how it changes through the year</span></div></div>
       </article>
       <article class="lesson l4 flip" id="act-museum">
-        <div class="l-art"><img src="img/liv-museum.webp" width="656" height="700" alt="Illustration of a field-journal page with a stone, a feather, a leaf, and an acorn, each with a handwritten label." style="width:min(340px,100%)"><div style="display:flex;gap:18px;align-items:end"><img src="img/liv-pinecone.webp" width="119" height="200" alt="Drawing of a pinecone with a label." style="width:90px"><img src="img/liv-twig.webp" width="203" height="260" alt="Drawing of a twig with a label." style="width:110px"></div></div>
+        <div class="l-art"><img src="img/liv-museum.webp" width="656" height="700" alt="Illustration of a field-journal page with a stone, a feather, a leaf, and an acorn, each with a handwritten label." style="width:min(340px,100%)" loading="lazy" decoding="async"><div style="display:flex;gap:18px;align-items:end"><img src="img/liv-pinecone.webp" width="119" height="200" alt="Drawing of a pinecone with a label." style="width:90px" loading="lazy" decoding="async"><img src="img/liv-twig.webp" width="203" height="260" alt="Drawing of a twig with a label." style="width:110px" loading="lazy" decoding="async"></div></div>
         <div class="l-body"><div class="l-num">Activity 4</div>
           <h3>Create a museum of ordinary wonders</h3>
           <p class="l-tag">Collect. Label. Imagine a story.</p>
           <p>The stone that looked like the moon, the feather found after the storm, the smallest pinecone in the forest, the leaf with a secret map. Every treasure deserves a label.</p>
-          <div class="facts"><div class="age-fact"><span>Ages</span>4 to 10</div><div><span>You’ll need</span>A box or tray, small paper labels, and a pencil</div><div><span>Where</span>Collect outside, display at home</div></div><h4 class="l-h">Start a tiny museum</h4><ol class="steps4"><li><b>Collect</b>On your next walk, choose a few objects that catch your eye.</li><li><b>Label</b>Give each one a handwritten label. What is it? Where did you find it? What does it look like?</li><li><b>Display</b>Arrange your collection in a box, on a tray, or along a windowsill.</li><li><b>Imagine</b>Look at your collection and imagine a story.</li></ol><div class="side-box" style="max-width:none;margin-top:18px"><h4>Make natural pigments</h4><p>With safe, familiar materials, rub damp soil, berries, petals, grass, or fallen leaves onto paper. Which colors stay? Which disappear? Which become unexpected as they dry?</p><div class="swatches"><img src="img/liv-pigments.webp" width="520" height="126" alt="Painted swatches of berry, soil, and leaf colors."></div></div><div class="science"><b>The science bit</b> People who feel more connected to nature are more likely to protect it, and that connection can be grown.</div><div class="further"><b>Go further</b><span>Adopt a tree: visit it through the year, draw it, measure it, give it a name</span><span>Keep a firsts calendar: the first bud, ripe berry, firefly, or frost</span></div></div>
+          <div class="facts"><div class="age-fact"><span>Ages</span>4 to 10</div><div><span>You’ll need</span>A box or tray, small paper labels, and a pencil</div><div><span>Where</span>Collect outside, display at home</div></div><h4 class="l-h">Start a tiny museum</h4><ol class="steps4"><li><b>Collect</b>On your next walk, choose a few objects that catch your eye.</li><li><b>Label</b>Give each one a handwritten label. What is it? Where did you find it? What does it look like?</li><li><b>Display</b>Arrange your collection in a box, on a tray, or along a windowsill.</li><li><b>Imagine</b>Look at your collection and imagine a story.</li></ol><div class="side-box" style="max-width:none;margin-top:18px"><h4>Make natural pigments</h4><p>With safe, familiar materials, rub damp soil, berries, petals, grass, or fallen leaves onto paper. Which colors stay? Which disappear? Which become unexpected as they dry?</p><div class="swatches"><img src="img/liv-pigments.webp" width="520" height="126" alt="Painted swatches of berry, soil, and leaf colors." loading="lazy" decoding="async"></div></div><div class="science"><b>The science bit</b> People who feel more connected to nature are more likely to protect it, and that connection can be grown.</div><div class="further"><b>Go further</b><span>Adopt a tree: visit it through the year, draw it, measure it, give it a name</span><span>Keep a firsts calendar: the first bud, ripe berry, firefly, or frost</span></div></div>
       </article>
       <article class="lesson l1" id="act-care">
-        <div class="l-art"><img src="img/liv-garden.webp" width="521" height="407" alt="Illustration of pink and yellow flowers with a bee and a bluebird sitting on a rock." style="width:min(360px,100%)"><div style="display:flex;gap:20px;align-items:end;justify-content:center"><img src="img/liv-flowers.webp" width="196" height="217" alt="" aria-hidden="true" style="width:110px"><img src="img/liv-can.webp" width="333" height="296" alt="Drawing of a watering can sprinkling a seedling." style="width:150px"></div></div>
+        <div class="l-art"><img src="img/liv-garden.webp" width="521" height="407" alt="Illustration of pink and yellow flowers with a bee and a bluebird sitting on a rock." style="width:min(360px,100%)" loading="lazy" decoding="async"><div style="display:flex;gap:20px;align-items:end;justify-content:center"><img src="img/liv-flowers.webp" width="196" height="217" alt="" aria-hidden="true" style="width:110px" loading="lazy" decoding="async"><img src="img/liv-can.webp" width="333" height="296" alt="Drawing of a watering can sprinkling a seedling." style="width:150px" loading="lazy" decoding="async"></div></div>
         <div class="l-body"><div class="l-num">Activity 5</div>
           <h3>Care for something alive</h3>
           
@@ -205,11 +209,11 @@
       </article>
       <div class="sparks">
         <h3 class="g-label">Quick sparks for any day</h3>
-        <div class="spark-row"><div class="spark"><img src="img/liv-signpost.webp" width="346" height="400" alt="Drawing of a signpost pointing to explore, wander, and discover."><b>Let the child choose the path</b><p>At each crossing, let the child decide. The destination matters less than the feeling of leading the expedition.</p></div><div class="spark"><img src="img/liv-earthart.webp" width="500" height="229" alt="Drawing of a spiral made of stones and leaves."><b>Make earth art</b><p>Use rocks, sand, sticks, and leaves to create a giant picture. A spiral? A sun? A heart? Imagine how it looks from space!</p></div><div class="spark"><img src="img/liv-autumn.webp" width="158" height="260" alt="Drawing of an autumn leaf card."><b>Create a family nature ritual</b><p>Gather chestnuts. Search for the first snowdrops. Visit the ocean on the first warm day. Do it every year and give your child a history with a place.</p></div><div class="spark"><img src="img/liv-capsule.webp" width="520" height="517" alt="Drawing of a raccoon holding a box labeled Life on Earth, filled with a feather, pinecone, leaves, and a photo."><b>Create a time capsule for aliens</b><p>Gather seeds, leaves, a feather, a photo, drawings, and a small note. What would help someone from another planet understand life on Earth?</p></div></div>
+        <div class="spark-row"><div class="spark"><img src="img/liv-signpost.webp" width="346" height="400" alt="Drawing of a signpost pointing to explore, wander, and discover." loading="lazy" decoding="async"><b>Let the child choose the path</b><p>At each crossing, let the child decide. The destination matters less than the feeling of leading the expedition.</p></div><div class="spark"><img src="img/liv-earthart.webp" width="500" height="229" alt="Drawing of a spiral made of stones and leaves." loading="lazy" decoding="async"><b>Make earth art</b><p>Use rocks, sand, sticks, and leaves to create a giant picture. A spiral? A sun? A heart? Imagine how it looks from space!</p></div><div class="spark"><img src="img/liv-autumn.webp" width="158" height="260" alt="Drawing of an autumn leaf card." loading="lazy" decoding="async"><b>Create a family nature ritual</b><p>Gather chestnuts. Search for the first snowdrops. Visit the ocean on the first warm day. Do it every year and give your child a history with a place.</p></div><div class="spark"><img src="img/liv-capsule.webp" width="520" height="517" alt="Drawing of a raccoon holding a box labeled Life on Earth, filled with a feather, pinecone, leaves, and a photo." loading="lazy" decoding="async"><b>Create a time capsule for aliens</b><p>Gather seeds, leaves, a feather, a photo, drawings, and a small note. What would help someone from another planet understand life on Earth?</p></div></div>
       </div>
 
       <div class="pack" id="join">
-        <img src="img/liv-hedgehog2.webp" width="418" height="205" alt="Illustration of a hedgehog in the grass.">
+        <img src="img/liv-hedgehog2.webp" width="418" height="205" alt="Illustration of a hedgehog in the grass." loading="lazy" decoding="async">
         <div>
           <div class="w-label">Free with the Collective</div>
           <h3>Get the Living World activity pack</h3>
@@ -231,7 +235,7 @@
     <div class="wrap">
       <div class="w-label">Connected worlds</div>
       <h2 class="big">Where The Living World meets the others</h2>
-      <div class="links"><a class="link" href="inner-world.html" style="--c:var(--inner)"><img src="img/inner.webp" width="297" height="349" alt="" aria-hidden="true"><div><h4>The Inner World</h4><p>Brain connections, microbiome, and developing biological systems. <i>Life happening inside us.</i></p></div></a><a class="link" href="moving-world.html" style="--c:var(--moving)"><img src="img/moving.webp" width="328" height="349" alt="" aria-hidden="true"><div><h4>The Moving World</h4><p>Running, climbing, balancing, building, and falling. <i>The body learns by exploring the world.</i></p></div></a><a class="link" href="imagined-world.html" style="--c:var(--imagined)"><img src="img/imagined.webp" width="358" height="349" alt="" aria-hidden="true"><div><h4>The Imagined World</h4><p>Play, stories, and possibilities. <i>What else could this become?</i></p></div></a><div class="link" style="--c:var(--wondering)"><img src="img/wondering.webp" width="277" height="349" alt="" aria-hidden="true"><div><h4>The Wondering World</h4><p>Questions, attention, and discovery.</p><span class="soon">Opening soon</span></div></div><a class="link" href="social-world.html" style="--c:var(--social)"><img src="img/social.webp" width="359" height="349" alt="" aria-hidden="true"><div><h4>The Social World</h4><p>Affection, love, friendship, laughter, family, and community. <i>A world made between us.</i></p></div></a></div>
+      <div class="links"><a class="link" href="inner-world.html" style="--c:var(--inner)"><img src="img/inner.webp" width="297" height="349" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><h4>The Inner World</h4><p>Brain development, microbiome, and the body’s growing systems. <i>Life happening inside us.</i></p></div></a><a class="link" href="moving-world.html" style="--c:var(--moving)"><img src="img/moving.webp" width="328" height="349" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><h4>The Moving World</h4><p>Running, climbing, balancing, building, and falling. <i>The body learns by exploring the world.</i></p></div></a><a class="link" href="imagined-world.html" style="--c:var(--imagined)"><img src="img/imagined.webp" width="358" height="349" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><h4>The Imagined World</h4><p>Pretend play, stories, and free time. <i>What else could this become?</i></p></div></a><div class="link" style="--c:var(--wondering)"><img src="img/wondering.webp" width="277" height="349" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><h4>The Wondering World</h4><p>Curiosity, questions, and attention.</p><span class="soon">Opening soon</span></div></div><a class="link" href="social-world.html" style="--c:var(--social)"><img src="img/social.webp" width="359" height="349" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><h4>The Social World</h4><p>Relationships, belonging, and helping others. <i>A world made between us.</i></p></div></a></div>
       <div class="next">
         <a href="inner-world.html">← The Inner World</a>
         <a href="moving-world.html">Next: The Moving World →</a>
@@ -243,7 +247,7 @@
 <footer class="site-foot">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <img src="img/logo.webp" width="64" height="64" alt="">
+      <img src="img/logo.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
       <p class="hand">A field journal about science, wonder, and everyday adventures that shape childhood.</p>
       <p><a href="https://www.instagram.com/connectedchildfieldnotes/" target="_blank" rel="noopener">Instagram · @connectedchildfieldnotes</a></p>
     </div>
@@ -255,7 +259,7 @@
           <li><a href="living-world.html">The Living World</a></li>
           <li><a href="moving-world.html">The Moving World</a></li>
           <li><a href="imagined-world.html">The Imagined World</a></li>
-          <li><a href="paper.html">The Wondering World</a></li>
+          <li><a href="index.html#worlds">The Wondering World</a></li>
           <li><a href="social-world.html">The Social World</a></li>
       </ul>
     </div>
@@ -271,7 +275,7 @@
       <h4>About</h4>
       <ul>
         <li><a href="index.html#why">Why I made this</a></li>
-        <li><a href="index.html#signup">Join the Collective</a></li>
+        <li><a href="index.html#signup">Join the Collective (free activity pack)</a></li>
         <li><a href="contact.html">Contact and contributions</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>

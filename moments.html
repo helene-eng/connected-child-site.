@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Kalam:wght@400;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261207e">
+<link rel="stylesheet" href="css/site.css?v=20261207f">
 <style>
 .m-filter{display:grid;gap:10px;background:#fffdf6;border:1.5px solid var(--line);border-radius:18px;padding:16px 20px;margin:6px 0 26px}
 .f-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -47,7 +47,7 @@
 @media (max-width:960px){.moments{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.moments{grid-template-columns:1fr}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Start with your moment", "description": "Rainy afternoon, big meltdown, picky eater, siblings fighting? Start with the moment you are living and find an idea to try, and the research behind it.", "url": "https://theconnectedchildfieldnotes.com/moments.html", "inLanguage": "en", "author": {"@type": "Organization", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/"}, "publisher": {"@type": "Organization", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/", "logo": "https://theconnectedchildfieldnotes.com/img/logo-512.png", "sameAs": ["https://www.instagram.com/connectedchildfieldnotes/"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Start with your moment", "description": "Rainy afternoon, big meltdown, picky eater, siblings fighting? Start with the moment you are living and find an idea to try, and the research behind it.", "url": "https://theconnectedchildfieldnotes.com/moments.html", "inLanguage": "en", "author": {"@type": "Person", "name": "Hélène Caillate", "url": "https://theconnectedchildfieldnotes.com/#why", "sameAs": ["https://www.linkedin.com/in/helene-caillate-7b42a114/", "https://www.instagram.com/connectedchildfieldnotes/"]}, "publisher": {"@type": "Organization", "name": "The Connected Child Field Notes", "url": "https://theconnectedchildfieldnotes.com/", "logo": "https://theconnectedchildfieldnotes.com/img/logo-512.png", "sameAs": ["https://www.linkedin.com/in/helene-caillate-7b42a114/", "https://www.instagram.com/connectedchildfieldnotes/"]}}</script>
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -55,13 +55,14 @@
 
 <header class="wrap top">
   <a class="mark" href="index.html"><img src="img/logo.webp" width="84" height="84" alt="The Connected Child Field Notes"></a>
-  <nav aria-label="Main">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" onclick="var n=document.getElementById('main-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
+  <nav aria-label="Main" id="main-nav">
     <a href="moments.html" aria-current="page">Start with your moment</a>
     <a href="index.html#worlds">The six worlds</a>
     <a href="paper.html">The white paper</a>
     <a href="sources.html">Sources</a>
     <a href="index.html#why">About</a>
-    <a class="pill" href="index.html#signup">Join the Collective</a>
+    <a class="pill" href="index.html#signup">Free activity pack</a>
   </nav>
 </header>
 
@@ -210,7 +211,7 @@
           <li><a href="living-world.html">The Living World</a></li>
           <li><a href="moving-world.html">The Moving World</a></li>
           <li><a href="imagined-world.html">The Imagined World</a></li>
-          <li><a href="paper.html">The Wondering World</a></li>
+          <li><a href="index.html#worlds">The Wondering World</a></li>
           <li><a href="social-world.html">The Social World</a></li>
       </ul>
     </div>
@@ -226,7 +227,7 @@
       <h4>About</h4>
       <ul>
         <li><a href="index.html#why">Why I made this</a></li>
-        <li><a href="index.html#signup">Join the Collective</a></li>
+        <li><a href="index.html#signup">Join the Collective (free activity pack)</a></li>
         <li><a href="contact.html">Contact and contributions</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
@@ -256,6 +257,8 @@
       state[g.dataset.f]=b.dataset.v;apply();
     });
   });
+  var q=new URLSearchParams(location.search).get('age');
+  if(q){var gb=document.querySelector('.f-group[data-f="age"] button[data-v="'+q+'"]');if(gb)gb.click();}
   document.querySelector('.f-surprise').addEventListener('click',function(){
     var pool=cards.filter(function(c){return !c.hidden;});if(!pool.length)pool=cards;
     var c=pool[Math.floor(Math.random()*pool.length)];

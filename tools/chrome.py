@@ -10,13 +10,14 @@ def header(p, page):
         return ' aria-current="page"' if page == target else ''
     return f'''<header class="wrap top">
   <a class="mark" href="{home or '#'}"><img src="{p}img/logo.webp" width="84" height="84" alt="The Connected Child Field Notes"></a>
-  <nav aria-label="Main">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" onclick="var n=document.getElementById('main-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
+  <nav aria-label="Main" id="main-nav">
     <a href="{p}moments.html"{cur('moments.html')}>Start with your moment</a>
     <a href="{home}#worlds">The six worlds</a>
     <a href="{p}paper.html"{cur('paper.html')}>The white paper</a>
     <a href="{p}sources.html"{cur('sources.html')}>Sources</a>
     <a href="{home}#why">About</a>
-    <a class="pill" href="{home}#signup">Join the Collective</a>
+    <a class="pill" href="{home}#signup">Free activity pack</a>
   </nav>
 </header>'''
 
@@ -24,7 +25,7 @@ def footer(p, page):
     home = '' if page == 'index.html' else p + 'index.html'
     worlds = [('inner', 'Inner'), ('living', 'Living'), ('moving', 'Moving'),
               ('imagined', 'Imagined'), ('wondering', 'Wondering'), ('social', 'Social')]
-    wl = '\n'.join(f'          <li><a href="{p}{k + "-world.html" if k != "wondering" else "paper.html"}">The {n} World</a></li>' for k, n in worlds)
+    wl = '\n'.join(f'          <li><a href="{p}{k + "-world.html" if k != "wondering" else home + "#worlds"}">The {n} World</a></li>' for k, n in worlds)
     return f'''<footer class="site-foot">
   <div class="wrap foot-grid">
     <div class="foot-brand">
@@ -51,7 +52,7 @@ def footer(p, page):
       <h4>About</h4>
       <ul>
         <li><a href="{home}#why">Why I made this</a></li>
-        <li><a href="{home}#signup">Join the Collective</a></li>
+        <li><a href="{home}#signup">Join the Collective (free activity pack)</a></li>
         <li><a href="{p}contact.html">Contact and contributions</a></li>
         <li><a href="{p}privacy.html">Privacy</a></li>
       </ul>
