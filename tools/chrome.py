@@ -25,7 +25,7 @@ def footer(p, page):
     home = '' if page == 'index.html' else p + 'index.html'
     worlds = [('inner', 'Inner'), ('living', 'Living'), ('moving', 'Moving'),
               ('imagined', 'Imagined'), ('wondering', 'Wondering'), ('social', 'Social')]
-    wl = '\n'.join(f'          <li><a href="{p}{k + "-world.html" if k != "wondering" else home + "#worlds"}">The {n} World</a></li>' for k, n in worlds)
+    wl = '\n'.join(f'          <li><a href="{p}{k + "-world.html" if k != "wondering" else "index.html#worlds"}">The {n} World</a></li>' for k, n in worlds)
     return f'''<footer class="site-foot">
   <div class="wrap foot-grid">
     <div class="foot-brand">
