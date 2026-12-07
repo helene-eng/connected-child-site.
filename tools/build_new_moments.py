@@ -71,7 +71,7 @@ page('screen-time-for-kids-ideas-that-compete.html',
      'The newest guidance from pediatricians focuses less on counting minutes and more on what screens push out: sleep, movement, play and time together. The easiest win is filling that time with something your kids want to do. Start with one screen-free moment a day, like meals.',
      'Pediatricians now focus less on minutes and more on what screens replace. What that means, plus fun, easy screen-free ideas kids actually choose.',
      'im-clothespin.webp', ['moving', 'imagined', 'living'],
-     [('moving-world.html', 'act-quest'), ('imagined-world.html', 'act-objects'), ('imagined-world.html', 'act-story')],
+     [('moving-world.html', 'act-quest'), ('imagined-world.html', 'act-objects'), ('imagined-world.html', 'act-clue')],
      [sec('What the guidelines say',
           '    <p>The American Academy of Pediatrics replaced its old screen time rules in February 2026. Its new policy moves beyond simple time limits to focus on quality, context and conversation. It asks families to look at what screen time crowds out, like sleep, physical activity and outdoor play, and suggests a family media plan, device-free meals and adults modeling the habits they want to see.</p>\n'
           '    <p>For young children, the age guidance is still clear. The World Health Organization recommends no screen time for babies under 1, and no more than one hour of sitting screen time a day for ages 2 to 4, with less being better. Pediatricians say babies under 18 months learn best from real-world interactions.</p>\n'
@@ -137,6 +137,7 @@ page('sensory-play-ideas-from-your-kitchen.html',
 # 4. Meltdown / tantrums (rewrite same address)
 old = open('moments/what-to-do-when-your-child-has-a-meltdown.html', encoding='utf-8').read()
 why_old = re.search(r'<section class="mp-sec mp-why".*?<h2>Why it works</h2>\n(.*?)\n    <p class="mp-tip">', old, re.S).group(1)
+why_old = re.sub(r'\s*<a class="mp-go"[^\n]*', '', why_old)
 page('what-to-do-when-your-child-has-a-meltdown.html',
      'Toddler tantrums and meltdowns: what’s normal and what helps',
      'Toddler tantrums and meltdowns: what’s normal, and what helps',
