@@ -1,6 +1,6 @@
 # The Connected Child Field Notes
 
-> A field journal by a mom of three about what helps children thrive. It is organized into six connected worlds (Inner, Living, Moving, Imagined, Wondering, Social). Each world explains what researchers have found in plain language, with sources, and turns it into activities families can try. Written for parents and caregivers, not as medical advice.
+> A field journal by a mom of three about what helps children thrive. It is organized into six connected worlds (Inner, Living, Moving, Imagined, Wondering, Social). Each world explains simply what researchers have found, with sources, and turns it into activities families can try. Written for parents and caregivers, not as medical advice.
 
 Every research claim on the site links to its source on the Sources page. Where evidence is early or observational, the pages say so.
 
@@ -33,4 +33,4 @@ Every research claim on the site links to its source on the Sources page. Where 
 
 ## White paper
 
-- [The Connected Child: Children Grow Through What They Connect With](https://theconnectedchildfieldnotes.com/paper.html): the research synthesis behind the six worlds, with 86 references. PDF: https://theconnectedchildfieldnotes.com/the-connected-child-white-paper.pdf
+- [The Connected Child: A Six-World Framework for Helping Children Thrive](https://theconnectedchildfieldnotes.com/paper.html): the research synthesis behind the six worlds, by Hélène Caillate, with five guiding principles, a vision and 86 references. PDF: https://theconnectedchildfieldnotes.com/the-connected-child-white-paper.pdf

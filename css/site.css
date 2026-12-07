@@ -461,3 +461,4 @@ body{overflow-x:hidden}
 .hero-open .obtn-green{background:#6C7E1E}
 .hero-open .obtn-green:hover{background:#5C6D16}
 @media (max-width:560px){.open-cta{align-self:stretch}.open-cta .open-btns{width:100%}}
+@media (max-width:820px){.open-row{grid-template-columns:1fr}.open-photo{display:none}.hero-open .open-line{max-width:none}}
