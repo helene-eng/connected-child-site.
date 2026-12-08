@@ -53,7 +53,7 @@
           <a class="obtn obtn-green" href="#worlds">See the six worlds</a>
         </div>
         <div class="open-worlds">
-          <div class="ow-strip"><img src="img/framework-tight.webp" alt="Illustrations of the six worlds: Inner, Living, Moving, Imagined, Wondering and Social."><a class="ow-inner" href="inner-world.html" aria-label="The Inner World"></a><a class="ow-living" href="living-world.html" aria-label="The Living World"></a><a class="ow-moving" href="moving-world.html" aria-label="The Moving World"></a><a class="ow-imagined" href="imagined-world.html" aria-label="The Imagined World"></a><a class="ow-wondering" href="#worlds" aria-label="The Wondering World (opening soon)"></a><a class="ow-social" href="social-world.html" aria-label="The Social World"></a></div>
+          <div class="ow-strip"><img src="img/framework-tight.webp" alt="Illustrations of the six worlds: Inner, Living, Moving, Imagined, Wondering and Social."><a class="ow-inner" href="inner-world.html" aria-label="The Inner World"></a><a class="ow-living" href="living-world.html" aria-label="The Living World"></a><a class="ow-moving" href="moving-world.html" aria-label="The Moving World"></a><a class="ow-imagined" href="imagined-world.html" aria-label="The Imagined World"></a><a class="ow-wondering" href="wondering-world.html" aria-label="The Wondering World"></a><a class="ow-social" href="social-world.html" aria-label="The Social World"></a></div>
           <span>Six worlds that shape childhood</span>
         </div>
         </div>
@@ -133,15 +133,16 @@
           <span class="go">Explore →</span>
         </div>
       </a>
-      <div class="card wondering soon" data-world="wondering">
+      <a class="card wondering" data-world="wondering" href="wondering-world.html">
         <img src="img/wondering.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
         <div>
           <div class="num">World five</div>
           <h3>The Wondering World</h3>
           <p class="what">Curiosity, questions, and attention</p>
-          <span class="soon-label">Opening soon</span>
+          <p class="tag">Why? Why? Why?</p>
+          <span class="go">Explore →</span>
         </div>
-      </div>
+      </a>
       <a class="card social" data-world="social" href="social-world.html">
         <img src="img/social.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
         <div>
@@ -328,7 +329,7 @@
           <li><a href="living-world.html">The Living World</a></li>
           <li><a href="moving-world.html">The Moving World</a></li>
           <li><a href="imagined-world.html">The Imagined World</a></li>
-          <li><a href="index.html#worlds">The Wondering World</a></li>
+          <li><a href="wondering-world.html">The Wondering World</a></li>
           <li><a href="social-world.html">The Social World</a></li>
       </ul>
     </div>
@@ -355,13 +356,13 @@
 
 <script>
 // Pages that exist so far. Add a world here once its page is published.
-const BUILT = ['inner','living','moving','imagined','social'];
+const BUILT = ['inner','living','moving','imagined','wondering','social'];
 const WORLDS = {
   inner:{name:"The Inner World",desc:"brain connections, microbiome, and developing biological systems",open:true},
   living:{name:"The Living World",desc:"soil, plants, animals, water, and weather",open:true},
   moving:{name:"The Moving World",desc:"running, climbing, balancing, building, and falling",open:true},
   imagined:{name:"The Imagined World",desc:"play, stories, and possibilities",open:true},
-  wondering:{name:"The Wondering World",desc:"questions, attention, and discovery",open:false},
+  wondering:{name:"The Wondering World",desc:"curiosity, questions, and attention",open:true},
   social:{name:"The Social World",desc:"affection, love, friendship, laughter, family, and community",open:true}
 };
 const cap = document.getElementById('caption');
