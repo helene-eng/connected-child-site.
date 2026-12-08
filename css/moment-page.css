@@ -145,3 +145,8 @@
 .mp-srcs li{font-size:14.5px;line-height:1.55;color:var(--ink-soft);margin-bottom:6px}
 .mp-srcs h2{font-size:22px}
 @media (max-width:700px){.mp-table{font-size:14.5px}.mp-table th:nth-child(3),.mp-table td:nth-child(3){display:none}}
+.mp-hero-art{float:right;width:min(360px,40%);margin:0 0 12px 24px}
+.mp-hero-art img{width:100%;height:auto;display:block}
+.mp-quick{clear:none}
+.mp-sec{clear:both}
+@media (max-width:700px){.mp-hero-art{float:none;width:80%;margin:0 auto 10px}}
