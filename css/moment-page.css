@@ -150,3 +150,6 @@
 .mp-quick{clear:none}
 .mp-sec{clear:both}
 @media (max-width:700px){.mp-hero-art{float:none;width:80%;margin:0 auto 10px}}
+.mp-act[data-art="none"]{grid-template-columns:1fr}
+.mp-steps-body .l-short{background:#fff;border:1.5px dashed color-mix(in srgb,var(--c) 55%,#fff);border-radius:12px;padding:10px 14px;margin:0 0 12px}
+.mp-steps-body .l-note{font-style:italic}

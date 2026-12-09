@@ -27,6 +27,7 @@ def steps_html(page, aid):
             if not m: break
             e = balanced(rest, m.start(), m.group(1)); rest = rest[:m.start()] + rest[e:]
     rest = re.sub(r'<h4 class="l-h">(?:(?!</h4>).)*</h4>\s*(?=<h4|<div class="science"|<div class="further"|$)', '', rest, flags=re.S)
+    rest = re.sub(r'<details class="l-more"><summary>.*?</summary>', '', rest, flags=re.S).replace('</details><!--/l-more-->', '')
     rest = re.sub(r'<img\b[^>]*>', '', rest)
     rest = re.sub(r'<input\b[^>]*>', '', rest)
     rest = re.sub(r'\sid="[^"]*"', '', rest)

@@ -15,6 +15,13 @@ AGES = {
  'social-world.html#act-beat': (2, 8), 'social-world.html#act-story': (4, 12),
  'social-world.html#act-team': (5, 12), 'social-world.html#act-everyone': (3, 12),
  'social-world.html#act-strange': (4, 12),
+ 'wondering-world.html#act-visitor': (4, 12),
+ 'wondering-world.html#act-street': (6, 12),
+ 'wondering-world.html#act-auction': (5, 12),
+ 'wondering-world.html#act-family': (5, 12),
+ 'wondering-world.html#act-dinner': (3, 12),
+ 'wondering-world.html#act-ice': (3, 10),
+ 'wondering-world.html#act-cinema': (5, 12),
 }
 # place: in = indoors, out = outdoors, go = on the go; time: quick = about 10 minutes, long = an hour or more
 MOMENT_TAGS = {
@@ -32,6 +39,9 @@ MOMENT_TAGS = {
  'things-to-do-with-kids-on-a-weekend-afternoon': (['in', 'out'], ['long']),
  'activities-for-grandparents-and-grandkids': (['in'], ['long']),
  'family-dinner-conversation-with-kids': (['in'], ['quick']),
+ 'screen-time-for-kids-ideas-that-compete': (['in', 'out'], ['quick', 'long']),
+ 'outdoor-activities-for-kids-by-age': (['out'], ['quick', 'long']),
+ 'sensory-play-ideas-from-your-kitchen': (['in'], ['quick']),
 }
 def label(a): return f'{a[0]} to {a[1]}'
 
