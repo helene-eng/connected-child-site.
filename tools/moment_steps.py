@@ -30,7 +30,7 @@ def steps_html(page, aid):
     rest = re.sub(r'<img\b[^>]*>', '', rest)
     rest = re.sub(r'<input\b[^>]*>', '', rest)
     rest = re.sub(r'\sid="[^"]*"', '', rest)
-    rest = rest.replace('href="', 'href="../').replace('href="../http', 'href="http').replace('href="../#', 'href="#')
+    rest = rest.replace('href="', 'href="../').replace('href="../http', 'href="http').replace('href="../#', 'href="../' + page + '#')
     return rest.strip()
 
 for f in sorted(glob.glob('moments/*.html')):

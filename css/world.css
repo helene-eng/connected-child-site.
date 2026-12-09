@@ -280,3 +280,8 @@ a.link:hover{border-color:var(--c);transform:translateY(-2px)}
 .finding-body > div{display:flow-root}.inline-fig ~ *{overflow:hidden}
 .spice-art .spice-ill{width:min(420px,100%);height:auto;transform:none}
 .spice-art img.spice-ill{width:min(380px,100%)}
+.feel-plain{font-size:inherit;line-height:1.6;color:var(--ink-soft);margin:0 0 12px}
+.w-byline{text-align:center;margin:8px auto 40px;font-size:14px}
+.garland{width:min(340px,60%)}
+.finding-body details.research{clear:both}
+@media (max-width:700px){.inline-fig{float:none;margin:6px auto 10px;text-align:center}.inline-fig img{margin:0 auto}}
