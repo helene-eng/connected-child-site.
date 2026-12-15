@@ -557,3 +557,13 @@ body{overflow-x:hidden}
 .p-intro{font-size:17px;line-height:1.6;color:var(--ink-soft);margin:14px 0 22px;max-width:62ch}
 .p-intro{max-width:none;font-size:18px;line-height:1.65}
 
+
+/* home: five principles summary */
+.hp-principles{margin:26px 0 22px}
+.hp-principles h3{font-family:'Fredoka',sans-serif;font-weight:600;font-size:22px;margin:0 0 12px;color:var(--forest,#2F4A35)}
+.hp-principles ol{list-style:none;counter-reset:p;padding:0;margin:0;display:grid;gap:10px}
+.hp-principles li{counter-increment:p;position:relative;padding:10px 14px 10px 52px;background:#fff;border-radius:14px;line-height:1.5;font-size:16px}
+.hp-principles li::before{content:counter(p);position:absolute;left:14px;top:10px;width:26px;height:26px;border-radius:50%;background:var(--c);color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center}
+.hp-principles li b{display:block}
+.hp-more{display:inline-block;margin-top:12px;font-weight:700;color:var(--orange,#C8642D);text-decoration:none}
+.hp-more:hover{text-decoration:underline}
