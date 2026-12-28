@@ -596,3 +596,17 @@ body{overflow-x:hidden}
 .p-zoom .p-three b{display:block;font-family:var(--display);font-weight:600;color:var(--forest);margin-bottom:3px}
 @media (max-width:760px){.p-zoom .p-three{grid-template-columns:1fr}}
 .topic h4 .s-note{display:block;font-weight:400;font-size:14px;line-height:1.45;margin-top:6px}
+
+.w-changed .ch-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0 8px}
+.w-changed .ch-stats div{background:#F6E5D8;border:1.5px solid #EBCDB8;border-radius:16px;padding:16px 18px}
+.w-changed .ch-stats b{display:block;font-family:var(--display);font-weight:600;font-size:34px;line-height:1.1;color:#5A2F17}
+.w-changed .ch-stats span{display:block;margin:6px 0 8px;font-size:16px;line-height:1.45;color:#6E3E22}
+.w-changed .ch-stats a{font-size:13px;color:var(--orange)}
+.w-changed .ch-text{max-width:720px;font-size:18px;line-height:1.6;margin:14px 0 18px}
+.w-changed .ch-rnp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.w-changed .ch-rnp div{background:#fff;border:1.5px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:12px 15px;font-size:15.5px;line-height:1.45}
+.w-changed .ch-rnp b{display:block;font-family:var(--display);font-weight:600;font-size:18px;color:var(--forest);margin-bottom:3px}
+.w-changed .ch-more{margin-top:16px}
+@media (max-width:760px){.w-changed .ch-stats,.w-changed .ch-rnp{grid-template-columns:1fr}}
+.w-changed .ch-stats.two{grid-template-columns:repeat(2,1fr)}
+@media (max-width:760px){.w-changed .ch-stats.two{grid-template-columns:1fr}}
