@@ -610,3 +610,6 @@ body{overflow-x:hidden}
 @media (max-width:760px){.w-changed .ch-stats,.w-changed .ch-rnp{grid-template-columns:1fr}}
 .w-changed .ch-stats.two{grid-template-columns:repeat(2,1fr)}
 @media (max-width:760px){.w-changed .ch-stats.two{grid-template-columns:1fr}}
+.how .steps{grid-template-columns:repeat(4,1fr);gap:24px}
+@media (max-width:1000px){.how .steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.how .steps{grid-template-columns:1fr}}
