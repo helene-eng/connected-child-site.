@@ -587,3 +587,12 @@ body{overflow-x:hidden}
 .int-band-go{background:var(--green);color:var(--paper);font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
 .int-band:hover .int-band-go{background:var(--orange)}
 @media (max-width:760px){.int-band{grid-template-columns:1fr;gap:12px;padding:20px}.int-band-go{justify-self:start}}
+
+.ci-chart.ci-img{max-width:640px}.ci-chart.ci-img img{width:100%;height:auto;display:block;border-radius:12px;border:1.5px solid var(--line)}
+.p-zoom figure{margin:22px 0 10px}.p-zoom figure img{width:100%;height:auto;display:block;border-radius:14px;border:1.5px solid var(--line)}
+.p-zoom figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:var(--ink-soft)}
+.p-zoom .p-three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 6px}
+.p-zoom .p-three div{background:#fff;border:1.5px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.45}
+.p-zoom .p-three b{display:block;font-family:var(--display);font-weight:600;color:var(--forest);margin-bottom:3px}
+@media (max-width:760px){.p-zoom .p-three{grid-template-columns:1fr}}
+.topic h4 .s-note{display:block;font-weight:400;font-size:14px;line-height:1.45;margin-top:6px}
